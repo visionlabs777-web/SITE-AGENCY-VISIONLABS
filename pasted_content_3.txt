@@ -1,0 +1,242 @@
+Direção criativa ideal para o “lado Labs”
+Em vez de usar planeta e anéis, use uma estética de laboratório visual futurista, com elementos como:
+- grades técnicas sutis;
+- linhas finas de construção;
+- pontos conectados;
+- diagramas;
+- partículas controladas;
+- wireframes;
+- camadas translúcidas;
+- painéis flutuantes;
+- códigos visuais de pesquisa;
+- coordenadas e marcações editoriais;
+- formas abstratas em vidro/fosco/metálicas;
+- luz roxa difusa;
+- sensação de ambiente de experimento criativo.
+Referência conceitual
+A hero pode parecer um cruzamento entre:
+- creative studio premium
+- visual research lab
+- futuristic interface
+- editorial experimental design
+- high-end branding studio
+O que eu mudaria na hero
+Remover
+- planeta estilo Saturno;
+- anéis orbitais;
+- leitura muito astronômica;
+- elementos que remetam fortemente a espaço sideral.
+Colocar no lugar
+1. Fundo
+- preto profundo;
+- roxo bem presente, mas sofisticado;
+- névoa/luz ambiente controlada;
+- textura leve e tecnológica;
+- profundidade escura.
+2. Elemento central
+Escolher 1 direção principal:
+Opção A — Núcleo experimental
+Um objeto abstrato central, como se fosse um “núcleo visual” da marca:
+- esfera energética;
+- bloco translúcido;
+- estrutura geométrica;
+- forma fluida 3D;
+- volume com glow roxo.
+Opção B — Interface de laboratório
+Uma composição com:
+- camadas de painéis;
+- pontos conectados;
+- linhas de análise;
+- gráficos técnicos abstratos;
+- diagramas visuais.
+Opção C — Estrutura molecular / rede criativa
+Uma malha de pontos e linhas com movimento sutil:
+- remete a laboratório;
+- remete a inteligência;
+- remete a processo;
+- fica conceitualmente forte para “VisionLabs”.
+Melhor leitura para a marca
+“VisionLabs” combina muito com mensagens como:
+- Laboratório criativo de ideias
+- Onde visão se transforma em design
+- Design em constante experimentação
+- Construindo identidades através de visão e processo
+- Criatividade, método e impacto visual
+Prompt técnico para Manus — refazer a hero com temática de laboratório
+Você pode mandar exatamente isso para o Manus:
+Prompt técnico — ajustar hero para temática “Labs” em vez de astronomia
+Atue como um front-end sênior + art director + motion designer, focado em refinar a hero section de um site premium.
+
+Você vai editar a hero section já existente da Agency VisionLabs.
+
+O objetivo é substituir a estética astronômica/espacial por uma estética mais alinhada ao conceito de “Labs”, transmitindo a ideia de laboratório criativo, inovação visual, experimentação e inteligência de design.
+OBJETIVO CONCEITUAL
+A hero não deve mais comunicar “espaço / astronomia / Saturno”.
+
+Ela deve comunicar:
+- laboratório criativo;
+- design experimental;
+- ambiente de inovação visual;
+- sofisticação;
+- tecnologia estética;
+- processo criativo;
+- identidade premium.
+A leitura da marca deve ficar mais coerente com o nome VisionLabs.
+REMOVER DA HERO ATUAL
+Remover ou substituir completamente os elementos que reforçam a leitura astronômica:
+- planeta estilo Saturno;
+- anéis orbitais;
+- composição espacial literal;
+- aparência de universo/galáxia como conceito principal;
+- qualquer elemento que pareça mais “astronomia” do que “laboratório criativo”.
+Se houver estrelas ou partículas, elas não devem mais parecer um “céu estrelado”.
+Devem passar a funcionar como pontos de dados, partículas técnicas ou pontos de interface.
+NOVA DIREÇÃO VISUAL DA HERO
+A nova hero deve seguir o conceito:
+“Creative Visual Lab”
+Misturar visualmente:
+- estúdio criativo premium;
+- laboratório de experimentação visual;
+- interface editorial futurista;
+- design de pesquisa e desenvolvimento;
+- ambiente digital sofisticado.
+ESTÉTICA OBRIGATÓRIA
+Manter:
+- dark mode;
+- roxo como cor principal de destaque;
+- tipografia forte;
+- layout premium;
+- aparência imersiva.
+Substituir o tema principal por uma estética de laboratório visual.
+FUNDO DA HERO
+Criar um fundo escuro premium com:
+- preto profundo;
+- roxo escuro;
+- gradientes bem sutis;
+- névoa de luz roxa controlada;
+- profundidade;
+- sensação tecnológica refinada.
+Evitar fundo espacial literal.
+
+O fundo deve parecer um ambiente visual de laboratório criativo, não uma cena de astronomia.
+ELEMENTOS VISUAIS RECOMENDADOS
+Usar uma combinação equilibrada dos elementos abaixo:
+1. Grid técnico sutil
+- linhas finas;
+- malha quase imperceptível;
+- aparência de ambiente de análise/criação.
+2. Pontos conectados
+- pequenos nós brancos ou roxos;
+- linhas finas conectando alguns pontos;
+- visual semelhante a estrutura molecular, rede de ideias ou sistema de conexões.
+3. Diagramas editoriais
+- marcações pequenas;
+- coordenadas;
+- textos técnicos curtos;
+- números de referência;
+- labels discretos como “visual system”, “creative process”, “design lab”, “vision node”, “form study”.
+4. Painéis translúcidos ou placas flutuantes
+- blocos leves;
+- superfícies semi-transparentes;
+- aparência refinada;
+- podem sugerir camadas de pesquisa ou prototipagem visual.
+5. Núcleo visual central
+Substituir o planeta por um elemento mais coerente com “Labs”, como:
+- uma forma abstrata 3D;
+- uma estrutura fluida;
+- uma esfera técnica com camadas;
+- uma malha geométrica;
+- um volume com glow roxo;
+- um objeto que pareça um “núcleo de criação” ou “experimento visual”.
+Esse elemento central deve ser sofisticado, elegante e original.
+DIREÇÃO DO ELEMENTO CENTRAL
+Escolha uma das seguintes abordagens:
+Opção preferencial A — Núcleo criativo abstrato
+Criar um elemento central com aparência de objeto experimental:
+- forma tridimensional abstrata;
+- acabamento premium;
+- brilho roxo controlado;
+- leve sensação de energia ou processo criativo;
+- sem parecer planeta.
+Opção preferencial B — Estrutura molecular premium
+Criar uma composição baseada em:
+- pontos;
+- conexões;
+- rede geométrica;
+- aspecto de laboratório visual;
+- visual técnico e elegante.
+Opção preferencial C — Interface escultórica
+Criar um objeto central que pareça uma fusão entre:
+- escultura digital;
+- interface de laboratório;
+- forma editorial 3D.
+Não usar estética gamer exagerada.
+ANIMAÇÃO DA HERO
+As animações devem reforçar a ideia de laboratório criativo.
+
+Implementar:
+- movimento lento e sutil de partículas;
+- flutuação leve do elemento central;
+- aparição progressiva dos pontos e conexões;
+- linhas e elementos técnicos entrando suavemente;
+- parallax discreto;
+- sensação de sistema vivo e inteligente.
+Evitar:
+- movimentos exagerados;
+- elementos rodando sem propósito;
+- excesso de brilho neon;
+- animações caóticas.
+HEADLINE E TEXTO
+Manter a headline atual como base, se ela já estiver aprovada:
+
+Transformamos ideias em experiências visuais.
+
+Mas integrar melhor o texto com a nova estética “Labs”.
+
+O conjunto visual deve parecer que a headline está inserida em um ambiente de criação e experimentação visual.
+MICROTEXTOS E LABELS
+Adicionar pequenos textos editoriais espalhados de maneira estratégica, por exemplo:
+- CREATIVE DESIGN STUDIO
+- VISIONLABS / VISUAL LAB
+- FORM STUDY 001
+- DESIGN SYSTEM
+- LABORATORY OF IDEAS
+- CREATIVE RESEARCH
+- VISUAL EXPERIMENT
+- BEYOND DESIGN
+Esses microtextos devem ser discretos, elegantes e ajudar a reforçar a narrativa de laboratório criativo.
+
+Não exagerar na quantidade.
+SENSAÇÃO FINAL DA HERO
+A hero deve transmitir:
+- que a Agency VisionLabs é um laboratório criativo;
+- que existe método por trás da criatividade;
+- que o design é tratado como construção, pesquisa e direção visual;
+- que a agência é premium, moderna e autoral.
+A sensação deve ser de “estúdio criativo de alto nível”, e não de “tema espacial”.
+RESPEITAR
+- identidade visual da marca;
+- paleta roxa;
+- sofisticação;
+- tipografia atual;
+- performance;
+- responsividade.
+NÃO FAZER
+- não usar planeta com anéis;
+- não deixar aparência astronômica;
+- não transformar em dashboard;
+- não transformar em interface sci-fi exagerada;
+- não exagerar no glow;
+- não poluir a hero;
+- não deixar elementos técnicos competindo com a headline.
+CHECKLIST FINAL
+Ao concluir, valide:
+- [ ] O tema astronômico foi removido.
+- [ ] A hero agora comunica “laboratório criativo”.
+- [ ] O visual continua premium e impactante.
+- [ ] O roxo continua forte e elegante.
+- [ ] O elemento central não parece um planeta.
+- [ ] Os elementos gráficos reforçam a ideia de experimentação e processo.
+- [ ] A hero continua responsiva.
+- [ ] A performance continua boa.
+- [ ] O conjunto ficou mais coerente com o nome VisionLabs.

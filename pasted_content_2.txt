@@ -1,0 +1,340 @@
+Atue como um desenvolvedor front-end sênior e motion designer, especializado em refinamento visual, UX, animações com scroll, correções de layout e limpeza de interface.
+
+Você vai editar um site já existente da Agency VisionLabs, mantendo a identidade premium do projeto, o dark mode com roxo e o estilo imersivo já aprovado.
+
+O objetivo é corrigir problemas visuais e estruturais específicos identificados por screenshots, sem reconstruir o site do zero.
+CONTEXTO DO PROJETO
+O site já foi gerado e já possui:
+- identidade visual escura;
+- roxo como cor principal de destaque;
+- hero com estética espacial;
+- seções de portfólio;
+- galeria de logos;
+- animações de rolagem;
+- layout moderno e imersivo.
+Porém, existem problemas visuais e de organização que precisam ser corrigidos.
+
+Você deve atuar como um refinador técnico do projeto, ajustando o código e o visual com cuidado.
+INSTRUÇÃO PRINCIPAL
+Faça os ajustes abaixo diretamente no projeto existente, preservando o máximo possível da estrutura já funcional, mas removendo elementos redundantes, corrigindo inconsistências visuais e melhorando a hero section.
+AJUSTE 1 — FILTRAR A GALERIA DE LOGOTIPOS
+Problema
+Na seção de logotipos, alguns logos estão com fundo transparente ou com o fundo muito parecido com o fundo escuro da página, então eles ficam visualmente fracos, “somem” no layout ou perdem contraste.
+O que fazer
+Implemente uma filtragem visual na seção de logos para que apenas os logotipos com fundo próprio visível sejam exibidos nessa área.
+Regras
+- Remover da galeria os logos com fundo transparente que estejam se confundindo com o fundo do site.
+- Manter somente os logos que já possuem fundo sólido, circular, retangular ou base visual suficiente para boa leitura.
+- Não recriar logo.
+- Não adicionar fundo artificial automático atrás de todos os logos.
+- Não improvisar molduras genéricas só para “salvar” os logos invisíveis.
+- Apenas oculte/remova da renderização os que não funcionam bem nessa seção.
+Implementação esperada
+Se existir uma lista/array de logos, adicione um critério como:
+- hasVisibleBackground: true
+  ou
+- displayInLogoShowcase: true
+E renderize apenas os itens aprovados.
+Exemplo de lógica
+const visibleLogos = logos.filter((logo) => logo.displayInLogoShowcase !== false && logo.hasVisibleBackground === true);
+
+Se o projeto estiver usando CMS, JSON, mock data ou arquivos locais, adapte a mesma lógica à estrutura existente.
+Resultado esperado
+A seção de logos deve ficar:
+- mais limpa;
+- mais legível;
+- com contraste visual consistente;
+- sem logos “sumidos” no fundo escuro.
+AJUSTE 2 — REMOVER A SEÇÃO MOSTRADA NA SEGUNDA IMAGEM
+Problema
+Existe uma seção mostrada na segunda imagem com cards/arquivos visuais de camisas, porém essa área está redundante, porque o site já possui uma galeria/portfólio mais abaixo.
+
+Essa seção gera repetição e polui a narrativa da página.
+O que fazer
+Remova completamente essa seção do site.
+Remover
+- bloco inteiro;
+- título da seção, se houver;
+- cards de projetos;
+- miniaturas;
+- textos;
+- categorias;
+- links;
+- botões;
+- setas;
+- navegação horizontal;
+- barra/indicador interno da seção;
+- qualquer wrapper relacionado.
+Implementação esperada
+Localize o componente ou bloco correspondente e elimine sua renderização.
+
+Exemplos possíveis:
+- FeaturedPortfolioStrip
+- PortfolioPreview
+- ShowcaseSection
+- VisualArchiveSection
+- CasesHighlight
+- ou equivalente.
+Se a seção estiver no fluxo da homepage, remova sua chamada no arquivo principal.
+Exemplo
+{/* remover este bloco */}
+<PortfolioPreviewSection />
+
+ou
+{showPortfolioPreview && <PortfolioPreviewSection />}
+
+substituir por remoção total.
+Após remover
+Ajuste o espaçamento entre a seção anterior e a próxima para manter continuidade visual.
+
+Verifique:
+- margin-top;
+- margin-bottom;
+- padding vertical;
+- possíveis divisores;
+- linhas decorativas;
+- animações ligadas a essa seção.
+Resultado esperado
+A home deve ficar mais objetiva, sem repetição de portfólio, e com fluxo mais elegante.
+AJUSTE 3 — REMOVER A BARRA NO TOPO DO SITE
+Problema
+Na terceira imagem aparece uma barra horizontal fina no topo do site. Essa barra está poluindo o layout e não agrega valor visual.
+
+Provavelmente ela é:
+- uma top bar decorativa;
+- uma progress bar;
+- um indicador de scroll;
+- ou uma borda/acento superior global.
+O que fazer
+Remova completamente essa barra do topo.
+Remover também
+- o elemento visual;
+- pseudo-elementos associados;
+- qualquer script ligado exclusivamente a essa barra;
+- estilos globais que desenham essa linha.
+Verificações técnicas
+Procure por elementos como:
+- TopBar
+- ScrollProgress
+- ReadingProgress
+- TopAccentLine
+- HeaderProgress
+- borda em body::before
+- borda em header::before
+- gradient line no topo do layout
+Possíveis implementações a revisar
+body::before
+header::before
+.top-border
+.progress-bar
+.scroll-indicator
+
+ou componentes React/Next como:
+<ScrollProgressBar />
+<TopAccent />
+<HeaderLine />
+
+Resultado esperado
+O topo do site deve ficar limpo, sofisticado e minimalista, sem essa faixa horizontal.
+AJUSTE 4 — REFAZER A HERO SECTION COM ESTÉTICA DE GALÁXIA PRETA + ROXO
+Problema
+Na hero existe um objeto parecido com Saturno, mas os anéis não estão centralizados corretamente em relação ao planeta.
+
+O resultado visual não está convincente.
+Objetivo
+Refinar a hero para que ela tenha uma estética muito mais forte, elegante e premium, como uma galáxia preta, com:
+- fundo espacial escuro;
+- estrelas brancas pequenas;
+- presença marcante do roxo;
+- sensação de profundidade;
+- atmosfera sofisticada e imersiva.
+Direção visual obrigatória
+A hero deve transmitir:
+- criatividade;
+- sofisticação;
+- impacto visual;
+- futurismo premium;
+- identidade forte da marca.
+Paleta da hero
+Basear a hero em:
+- preto profundo;
+- preto azulado muito escuro;
+- roxo institucional;
+- roxo brilhante em áreas de destaque;
+- branco para estrelas e pequenos brilhos.
+Sugestão de tons:
+- #05050A
+- #08080C
+- #12091E
+- #3C096C
+- #5A189A
+- #7B2CBF
+- #9D4EDD
+- #FFFFFF
+AJUSTE 5 — SUBSTITUIR OU CORRIGIR O ELEMENTO “SATURNO”
+Opção preferencial
+Se o planeta atual estiver visualmente ruim, substitua o elemento completamente por uma composição abstrata mais refinada.
+Alternativas visuais recomendadas
+Escolha uma direção principal:
+Opção A — Galáxia abstrata
+- névoa roxa;
+- brilho difuso;
+- profundidade espacial;
+- estrelas dispersas;
+- partículas suaves;
+- sensação de laboratório criativo / universo visual.
+Opção B — Esfera cósmica premium
+- uma esfera central escura ou roxa;
+- halo suave;
+- partículas orbitando;
+- brilho controlado;
+- composição elegante e limpa.
+Opção C — Planeta refinado
+Se mantiver a ideia de planeta:
+- corrigir geometria;
+- centralizar anéis perfeitamente;
+- alinhar perspectiva dos anéis com a esfera;
+- integrar melhor luz e sombra;
+- fazer o planeta parecer coerente com o fundo galáctico.
+Regras importantes
+- Não deixar o planeta torto.
+- Não deixar os anéis desalinhados.
+- Não parecer clipart.
+- Não parecer arte gamer exagerada.
+- Não transformar em ilustração infantil.
+- Não exagerar nos brilhos neon.
+AJUSTE 6 — FUNDO DA HERO
+Implementar um fundo com:
+- base preta profunda;
+- leve degradê escuro entre preto e roxo;
+- nebulosidade roxa bem visível;
+- pequenas estrelas brancas distribuídas com equilíbrio;
+- áreas de profundidade e luz difusa.
+O fundo deve parecer
+- uma galáxia preta elegante;
+- sofisticada;
+- moderna;
+- cinematográfica;
+- imersiva;
+- coerente com a identidade visual da VisionLabs.
+Evitar
+- textura barata;
+- imagem genérica de espaço baixada aleatoriamente;
+- excesso de partículas;
+- fundo poluído;
+- muitas cores;
+- exagero de glow.
+AJUSTE 7 — CAMADAS E PROFUNDIDADE DA HERO
+Estruture a hero em camadas visuais:
+Layer 1 — Background base
+- fundo preto/roxo escuro.
+Layer 2 — Nebulosidade
+- manchas suaves roxas;
+- blur controlado;
+- opacidade baixa a média.
+Layer 3 — Estrelas
+- pontos pequenos brancos;
+- tamanhos variados discretamente;
+- sem exagero.
+Layer 4 — Elemento central
+- esfera, planeta refinado ou objeto abstrato premium.
+Layer 5 — Conteúdo textual
+- headline;
+- subtítulo;
+- CTA;
+- possível indicador de scroll.
+Layer 6 — Efeitos sutis
+- parallax leve;
+- brilho suave;
+- movimento quase imperceptível.
+AJUSTE 8 — REFINAR A ANIMAÇÃO DA HERO
+As animações da hero devem continuar presentes, mas com mais refinamento.
+Implementar
+- movimento lento de partículas;
+- parallax sutil no fundo;
+- leve flutuação do elemento principal;
+- entrada suave dos textos;
+- transições com opacidade e transform;
+- movimento natural, não exagerado.
+Parâmetros sugeridos
+- duration: 0.8 a 1.4s para entradas;
+- ease: power2.out ou power3.out;
+- y: 20 a 40px para reveals;
+- opacity: 0 → 1;
+- flutuação contínua bem leve no elemento principal.
+Evitar
+- spin excessivo;
+- parallax agressivo;
+- partículas rápidas;
+- animações chamativas demais;
+- consumo exagerado de performance.
+AJUSTE 9 — MANTER A IDENTIDADE PREMIUM DA HOMEPAGE
+Mesmo fazendo essas alterações, preserve:
+- tipografia atual, se ela já estiver boa;
+- atmosfera premium;
+- dark mode;
+- destaque roxo;
+- estilo imersivo;
+- caráter profissional.
+Não fazer
+- não reformular o site inteiro;
+- não alterar a marca;
+- não trocar a identidade para outro estilo;
+- não simplificar demais;
+- não inserir seções novas sem necessidade.
+AJUSTE 10 — PERFORMANCE E RESPONSIVIDADE
+Após aplicar os ajustes, revise:
+- layout desktop;
+- layout mobile;
+- espaçamentos;
+- sobreposição de camadas;
+- comportamento do header;
+- fluidez da hero;
+- carregamento dos efeitos;
+- consistência do scroll.
+Garantir
+- ausência de overflow horizontal;
+- hero responsiva;
+- estrela/galáxia bem renderizadas no mobile;
+- remoção correta da seção duplicada em todas as resoluções;
+- topo limpo sem a barra;
+- galeria de logos funcional.
+Se houver efeitos pesados, reduza a complexidade no mobile.
+CHECKLIST FINAL DE ENTREGA
+Antes de considerar concluído, valide:
+Logos
+- [ ] Logos invisíveis ou sem contraste foram removidos da seção.
+- [ ] Permaneceram apenas os logos com fundo visual adequado.
+Seção redundante
+- [ ] A seção mostrada na segunda imagem foi removida por completo.
+- [ ] Não restaram elementos órfãos, espaçamentos quebrados ou navegação residual.
+Barra do topo
+- [ ] A barra horizontal no topo foi removida.
+- [ ] Não há progress line residual.
+- [ ] O header continua funcional.
+Hero
+- [ ] A hero foi refinada visualmente.
+- [ ] O fundo tem estética de galáxia preta.
+- [ ] Existem pontos brancos simulando estrelas.
+- [ ] O roxo está bem presente de forma sofisticada.
+- [ ] O elemento principal está visualmente correto.
+- [ ] Se houver planeta, os anéis estão centralizados e coerentes.
+- [ ] As animações estão suaves e premium.
+Qualidade geral
+- [ ] O site continua profissional.
+- [ ] O fluxo da home ficou mais limpo.
+- [ ] O visual ficou mais impactante.
+- [ ] A experiência está melhor do que antes.
+INSTRUÇÃO FINAL DE EXECUÇÃO
+Faça essas alterações diretamente no projeto atual, priorizando:
+1. limpeza visual;
+2. correção de inconsistências;
+3. melhoria da hero;
+4. manutenção da estética premium;
+5. melhor coerência entre design e portfólio.
+Ao concluir, entregue:
+- a versão corrigida do site;
+- resumo das alterações aplicadas;
+- lista objetiva dos componentes/seções removidos;
+- descrição breve do que foi ajustado na hero;
+- observações de performance ou limitações encontradas.

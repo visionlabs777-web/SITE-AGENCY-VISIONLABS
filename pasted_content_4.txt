@@ -1,0 +1,1140 @@
+# MASTER PROMPT — AGENCY VISIONLABS 2.0
+
+## REDESIGN COMPLETO — CREATIVE DNA LAB
+
+Atue como uma equipe multidisciplinar composta por:
+
+- Diretor de arte sênior.
+- UI/UX Designer.
+- Creative Developer.
+- Especialista em Three.js e WebGL.
+- Motion Designer.
+- Desenvolvedor Front-end sênior.
+- Especialista em experiências digitais imersivas.
+
+Sua missão é realizar um redesign visual completo do website existente da Agency VisionLabs, utilizando obrigatoriamente a imagem anexada como referência principal e definitiva de direção artística.
+
+A imagem anexada representa o resultado visual aprovado.
+
+Não trate essa imagem apenas como inspiração genérica. Utilize-a como guia de composição, iluminação, tipografia, botões, profundidade, paleta de cores, elementos gráficos e atmosfera visual.
+
+O website já existe. Trabalhe diretamente sobre o projeto atual, preservando os conteúdos, arquivos, projetos reais, funcionalidades e informações comerciais existentes.
+
+Não reconstrua funcionalidades que já estão operando corretamente sem necessidade.
+
+---
+
+## 01 — NOVO CONCEITO CRIATIVO
+
+Conceito oficial:
+
+**CREATIVE DNA — O DNA DA CRIATIVIDADE.**
+
+A Agency VisionLabs deverá ser apresentada como um laboratório criativo especializado em transformar ideias em experiências visuais.
+
+Toda a identidade do website deverá explorar os conceitos de:
+
+- DNA criativo.
+- Experimentação visual.
+- Construção de identidades.
+- Pesquisa e desenvolvimento criativo.
+- Evolução.
+- Conexões.
+- Estrutura.
+- Inovação.
+- Transformação.
+- Direção artística.
+
+O website deve parecer uma experiência digital desenvolvida por um laboratório criativo internacional.
+
+Combinar as seguintes linguagens visuais:
+
+- Creative Lab.
+- Digital Art Direction.
+- Futuristic Editorial Design.
+- Cinematic Web Design.
+- High-End Motion Design.
+- Experimental Branding.
+- Premium Dark UI.
+- Interactive 3D Experience.
+
+Abandonar completamente a temática anterior de astronomia.
+
+Remover planetas, Saturno, anéis planetários e demais elementos que façam o website parecer um projeto sobre espaço sideral.
+
+---
+
+## 02 — REFERÊNCIA VISUAL OBRIGATÓRIA
+
+Utilizar a primeira imagem anexada como referência central de todo o redesign.
+
+Reproduzir com a maior fidelidade visual possível:
+
+- Composição da Hero Section.
+- Escala dos títulos.
+- Distribuição dos textos.
+- Contraste entre branco e roxo.
+- Formato dos botões.
+- Estilo dos ícones.
+- Iluminação roxa.
+- Profundidade do fundo.
+- DNA tridimensional.
+- Material translúcido do DNA.
+- Elementos técnicos de laboratório.
+- Pequenas marcações editoriais.
+- Conexões entre elementos.
+- Hierarquia visual.
+- Espaçamentos.
+- Atmosfera cinematográfica.
+
+Não utilizar a imagem completa como background estático do site.
+
+Reconstruir todos os elementos de interface em HTML, CSS e componentes funcionais.
+
+Os textos, botões, menus e links devem ser elementos reais, responsivos, acessíveis e interativos.
+
+Utilizar obrigatoriamente o arquivo SVG original da Agency VisionLabs, e não uma recriação da marca presente na imagem conceitual.
+
+---
+
+## 03 — DESIGN SYSTEM GLOBAL
+
+Criar um novo sistema visual e aplicá-lo a todas as páginas e seções.
+
+Centralizar os estilos utilizando CSS Custom Properties ou os tokens do sistema existente.
+
+Paleta sugerida, baseada na imagem aprovada:
+
+```css
+:root {
+  --background-primary: #050308;
+  --background-secondary: #0B0711;
+  --surface-primary: #100A19;
+  --surface-secondary: #180D25;
+
+  --brand-purple-dark: #3C096C;
+  --brand-purple: #5A189A;
+  --purple-vibrant: #840CE6;
+  --purple-highlight: #B44CFF;
+  --purple-light: #D5A0FF;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #B7B2C0;
+  --text-muted: #82788E;
+
+  --border-subtle: rgba(255,255,255,0.12);
+  --border-purple: rgba(180,76,255,0.35);
+
+  --radius-button: 14px;
+  --radius-card: 12px;
+
+  --glow-purple: rgba(132,12,230,0.25);
+}
+```
+
+Preservar as cores originais da logomarca.
+
+O preto deve ser predominante, com roxo vibrante aplicado em pontos estratégicos.
+
+Criar profundidade através de iluminação ambiental, superfícies escuras, bordas discretas e elementos gráficos cuidadosamente posicionados.
+
+Evitar que todas as seções tenham exatamente o mesmo fundo.
+
+Criar variações de iluminação e composição, mantendo unidade visual.
+
+---
+
+## 04 — REDESIGN COMPLETO DOS BOTÕES
+
+Substituir todos os estilos atuais de botões do website pelo novo padrão visual apresentado na imagem de referência.
+
+Criar três variantes globais reutilizáveis.
+
+### Variante 01 — Botão primário
+
+Utilizar para:
+
+- Iniciar meu projeto.
+- Solicitar orçamento.
+- Vamos criar juntos.
+- Enviar orçamento.
+- Principais chamadas comerciais.
+
+Características:
+
+- Fundo roxo vibrante.
+- Degradê roxo sutil.
+- Cantos arredondados de aproximadamente 14px.
+- Texto branco.
+- Tipografia sem serifa com peso 600.
+- Ícone de seta diagonal.
+- Altura entre 52px e 60px.
+- Padding horizontal entre 24px e 32px.
+- Iluminação interna suave.
+- Sombra roxa controlada.
+
+Referência de CSS:
+
+```css
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  min-height: 56px;
+  padding: 16px 30px;
+
+  background: linear-gradient(
+    135deg,
+    #9A19F5 0%,
+    #7200D9 100%
+  );
+
+  color: #FFFFFF;
+  border: 1px solid rgba(205,130,255,0.25);
+  border-radius: 14px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  box-shadow:
+    0 8px 28px rgba(114,0,217,0.20),
+    inset 0 1px 0 rgba(255,255,255,0.16);
+
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease,
+    filter 250ms ease;
+}
+
+.button-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.10);
+
+  box-shadow:
+    0 10px 35px rgba(132,12,230,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.20);
+}
+```
+
+### Variante 02 — Botão secundário
+
+Utilizar para:
+
+- Explorar portfólio.
+- Conhecer projetos.
+- Ver detalhes.
+- Navegação complementar.
+
+Características:
+
+- Fundo preto ou transparente.
+- Borda cinza clara ou branca com baixa opacidade.
+- Cantos arredondados de 14px.
+- Texto branco.
+- Ícone de seta.
+- Mesma altura do botão primário.
+
+No hover:
+
+- Borda roxa.
+- Fundo roxo com baixa opacidade.
+- Leve iluminação.
+- Movimento discreto do ícone.
+
+### Variante 03 — Botão do header
+
+Utilizar no botão “Vamos conversar”.
+
+Características:
+
+- Formato arredondado em cápsula.
+- Fundo roxo escuro semitransparente.
+- Borda roxa vibrante.
+- Glow roxo discreto.
+- Texto branco.
+- Seta diagonal.
+
+O resultado deve ser visualmente próximo ao botão apresentado no canto superior direito da imagem aprovada.
+
+### Animações dos botões
+
+Implementar:
+
+- Hover suave.
+- Movimento de seta de 3px a 5px.
+- Iluminação progressiva.
+- Feedback de clique.
+- Efeito magnético discreto, somente quando apropriado.
+- Estados de foco acessíveis.
+- Estados disabled e loading, quando aplicáveis.
+
+Não utilizar botões quadrados, formatos recortados ou chanfrados.
+
+Não utilizar botões brancos como padrão principal.
+
+Padronizar todos os CTAs do website.
+
+---
+
+## 05 — HERO SECTION — DNA OF IDEAS
+
+Reconstruir a Hero Section utilizando a composição da imagem anexada.
+
+No desktop, desenvolver uma composição ampla, aproximadamente em tela cheia.
+
+Estrutura:
+
+- Header na parte superior.
+- Conteúdo textual à esquerda.
+- DNA tridimensional à direita.
+- Elementos gráficos técnicos integrados ao ambiente.
+- Fundo preto com iluminação roxa cinematográfica.
+
+Utilizar aproximadamente 45% da largura para o conteúdo textual e 55% para a composição visual.
+
+Permitir uma pequena sobreposição visual entre as áreas, sem comprometer a leitura.
+
+### Microtexto superior
+
+CREATIVE DESIGN STUDIO — AGENCY VISIONLABS
+
+Adicionar um pequeno ponto roxo iluminado antes do texto.
+
+### Headline
+
+Transformamos ideias em experiências visuais.
+
+Manter a seguinte divisão visual como referência:
+
+Transformamos  
+ideias em  
+experiências  
+visuais.
+
+As primeiras palavras devem ser brancas.
+
+“Experiências visuais.” deve receber destaque em roxo vibrante, semelhante à imagem aprovada.
+
+Utilizar uma tipografia monumental, moderna e com espaçamento preciso.
+
+Ajustar a escala responsivamente através de CSS clamp.
+
+### Subtítulo
+
+Criamos identidades e soluções visuais para marcas que desejam se destacar, transmitir credibilidade e transformar sua presença no mercado.
+
+### Botões
+
+Botão primário:
+
+Iniciar meu projeto ↗
+
+Botão secundário:
+
+Explorar portfólio ↓
+
+Utilizar obrigatoriamente os novos padrões de botões definidos neste documento.
+
+---
+
+## 06 — DNA TRIDIMENSIONAL REAL E ANIMADO
+
+Este é o elemento visual mais importante do website.
+
+Desenvolver uma estrutura tridimensional de DNA semelhante à apresentada na imagem de referência.
+
+Não utilizar simplesmente uma imagem estática rotacionada.
+
+Criar uma dupla hélice tridimensional real, com profundidade, iluminação e movimento contínuo.
+
+Preferencialmente utilizar Three.js ou React Three Fiber, conforme a arquitetura existente.
+
+### Geometria
+
+Construir:
+
+- Duas estruturas helicoidais principais.
+- Conexões transversais entre as duas hélices.
+- Estrutura volumétrica contínua.
+- Curvas suaves.
+- Conexões geometricamente precisas.
+- Espessura consistente.
+- Perspectiva tridimensional real.
+
+Utilizar curvas paramétricas para gerar as hélices.
+
+Exemplo conceitual:
+
+```js
+x = radius * Math.cos(t);
+y = pitch * t;
+z = radius * Math.sin(t);
+```
+
+A segunda hélice deverá possuir um deslocamento angular de PI, mantendo a simetria da dupla hélice.
+
+Utilizar TubeGeometry ou geometria equivalente para construir as estruturas principais.
+
+As conexões transversais devem permanecer corretamente alinhadas entre as duas hélices durante toda a animação.
+
+### Material do DNA
+
+Reproduzir o material visual presente na imagem:
+
+- Vidro translúcido.
+- Cristal roxo.
+- Reflexos violetas.
+- Transparência controlada.
+- Bordas luminosas.
+- Destaques brancos pontuais.
+- Sensação de profundidade.
+- Acabamento cinematográfico.
+
+Utilizar materiais fisicamente baseados quando apropriado.
+
+Configurar transmissão, roughness, metalness, clearcoat e iluminação de maneira equilibrada.
+
+Evitar aparência de plástico barato.
+
+### Composição
+
+O DNA deverá:
+
+- Ocupar grande parte da área direita.
+- Possuir orientação diagonal, semelhante à imagem.
+- Apresentar profundidade real.
+- Ultrapassar parcialmente os limites superiores e inferiores da composição, quando adequado.
+- Parecer monumental.
+- Permanecer visualmente integrado ao fundo.
+
+A inclinação deverá ser definida pelo grupo tridimensional completo, preservando o alinhamento entre hélices e conexões.
+
+---
+
+## 07 — ANIMAÇÃO INFINITA DO DNA
+
+Criar uma animação em loop verdadeiramente contínua.
+
+O DNA deve girar lentamente em torno do próprio eixo longitudinal, como uma estrutura tridimensional em constante movimento.
+
+O movimento deverá parecer hipnótico, elegante e sofisticado.
+
+### Comportamento obrigatório
+
+- Rotação contínua de 360 graus.
+- Duração aproximada de 20 a 30 segundos por ciclo.
+- Velocidade constante.
+- Leve flutuação vertical.
+- Movimento sutil em profundidade.
+- Pulsos luminosos em pontos estratégicos.
+- Reflexos variando naturalmente conforme a rotação.
+
+O primeiro e o último estado da animação devem ser equivalentes.
+
+Não permitir:
+
+- Saltos.
+- Cortes.
+- Reinícios perceptíveis.
+- Mudança brusca de velocidade.
+- Inversão abrupta de direção.
+
+Não girar o DNA como se fosse uma imagem plana.
+
+O eixo de rotação deve ser corretamente definido.
+
+Calcular a rotação com base no tempo decorrido, evitando diferenças de velocidade entre dispositivos.
+
+A animação contínua deve respeitar as configurações de movimento reduzido do usuário. Oferecer também uma opção discreta para pausar o movimento.
+
+---
+
+## 08 — INTERAÇÃO DO DNA COM O SCROLL
+
+Além do loop automático, implementar interações sincronizadas com a rolagem.
+
+Quando o visitante começar a descer a página:
+
+- O DNA deverá realizar uma leve mudança de perspectiva.
+- O elemento poderá se aproximar sutilmente da câmera.
+- A iluminação poderá mudar progressivamente.
+- As partículas poderão se deslocar em diferentes velocidades.
+- Os elementos técnicos poderão desaparecer suavemente.
+- A Hero Section deverá realizar uma transição cinematográfica para a próxima seção.
+
+Utilizar GSAP e ScrollTrigger, aproveitando as bibliotecas existentes no projeto.
+
+Separar a rotação contínua do DNA das transformações controladas pelo scroll, utilizando grupos tridimensionais independentes.
+
+Não permitir que as duas animações disputem a mesma propriedade de transformação.
+
+A rolagem deve permanecer natural e totalmente controlável pelo visitante.
+
+---
+
+## 09 — FUNDO E ATMOSFERA VISUAL
+
+Reproduzir a atmosfera da imagem anexada.
+
+Criar um fundo predominantemente preto, com áreas de iluminação roxa e profundidade visual.
+
+Utilizar camadas:
+
+Camada 01 — Fundo preto profundo.
+
+Camada 02 — Iluminação ambiental roxa.
+
+Camada 03 — Névoa e partículas luminosas controladas.
+
+Camada 04 — Grid técnico quase imperceptível.
+
+Camada 05 — DNA tridimensional.
+
+Camada 06 — Elementos técnicos editoriais.
+
+Camada 07 — Conteúdo e interface.
+
+O roxo deverá possuir presença visual significativa.
+
+Evitar que o fundo fique completamente preto e sem personalidade.
+
+A iluminação roxa deve envolver o DNA e criar integração com a composição geral.
+
+Não utilizar estrelas como elemento principal.
+
+Os pontos luminosos devem remeter a partículas, nós de conexão e experimentação visual.
+
+---
+
+## 10 — ELEMENTOS GRÁFICOS DE LABORATÓRIO
+
+Adicionar elementos técnicos semelhantes aos da imagem aprovada.
+
+Utilizar:
+
+- Linhas finas.
+- Marcações de análise.
+- Pequenos pontos luminosos.
+- Cantoneiras.
+- Conectores.
+- Coordenadas abstratas.
+- Grids.
+- Diagramas.
+- Pequenos textos monoespaçados.
+
+Microtextos recomendados:
+
+VISUAL LAB
+
+DESIGN RESEARCH
+
+DNA OF IDEAS
+
+CREATIVE PROCESS
+
+LABORATORY OF IDEAS
+
+FORM STUDY / 001
+
+VISION SYSTEM
+
+Os elementos devem ser integrados visualmente ao DNA.
+
+Algumas linhas podem conectar os microtextos a pontos específicos da estrutura tridimensional.
+
+Quando possível, projetar os pontos tridimensionais em coordenadas 2D para manter as conexões visualmente alinhadas durante o movimento.
+
+Não transformar a Hero Section em um painel de informações complexo.
+
+Os elementos técnicos devem reforçar o conceito, e não competir com a headline.
+
+---
+
+## 11 — HEADER E NAVEGAÇÃO
+
+Redesenhar o header seguindo a imagem anexada.
+
+Estrutura:
+
+- Logotipo oficial da Agency VisionLabs à esquerda.
+- Menu centralizado.
+- Botão “Vamos conversar” à direita.
+
+Menu:
+
+Início | Serviços | Portfólio | Sobre | Contato
+
+Utilizar tipografia branca, espaçamento amplo e aparência minimalista.
+
+O item ativo poderá receber uma pequena linha roxa abaixo do texto.
+
+O header deverá inicialmente estar integrado ao fundo da Hero Section.
+
+Durante a rolagem, utilizar fundo escuro semitransparente, com blur moderado quando necessário.
+
+Remover definitivamente a barra horizontal de progresso que anteriormente aparecia na parte superior do website.
+
+Não reintroduzir essa barra.
+
+No mobile, criar um menu elegante, totalmente funcional e coerente com o novo conceito.
+
+---
+
+## 12 — APLICAR O CONCEITO LABS EM TODO O WEBSITE
+
+Não limitar o redesign à Hero Section.
+
+Todas as seções devem compartilhar a mesma linguagem visual.
+
+Criar uma narrativa editorial baseada em um laboratório criativo.
+
+Utilizar numerações discretas e nomes conceituais para cada seção.
+
+Estrutura sugerida:
+
+01 / CREATIVE DNA — Hero Section.
+
+02 / OUR CAPABILITIES — Serviços.
+
+03 / VISUAL EXPERIMENTS — Portfólio.
+
+04 / CREATIVE PROCESS — Processo criativo.
+
+05 / ABOUT THE LAB — Sobre a agência.
+
+06 / START YOUR PROJECT — Contato.
+
+As nomenclaturas em inglês devem funcionar como pequenos elementos editoriais.
+
+Os títulos e conteúdos comerciais principais devem permanecer em português do Brasil.
+
+Cada seção poderá possuir uma composição diferente, mas todas devem parecer parte do mesmo sistema visual.
+
+---
+
+## 13 — REDESIGN DA SEÇÃO DE SERVIÇOS
+
+Título sugerido:
+
+**A criatividade está no nosso DNA.**
+
+Subtítulo:
+
+Desenvolvemos soluções visuais que transformam ideias em identidades marcantes.
+
+Reformular os cards existentes utilizando:
+
+- Fundo escuro.
+- Bordas finas.
+- Iluminação roxa discreta.
+- Numeração editorial.
+- Ícones minimalistas.
+- Imagens reais relacionadas aos serviços.
+- Tipografia consistente.
+- Microtextos técnicos.
+- Animações de entrada.
+- Botões com o novo padrão visual.
+
+Os cards podem apresentar uma composição Bento Grid, desde que não pareçam um template genérico.
+
+Criar um pequeno efeito de iluminação acompanhando a posição do cursor dentro dos cards.
+
+A iluminação deve desaparecer suavemente ao retirar o mouse.
+
+Preservar os serviços efetivamente oferecidos pela agência.
+
+Não adicionar serviços fictícios.
+
+---
+
+## 14 — REDESIGN DO PORTFÓLIO
+
+Título sugerido:
+
+**Experimentos que se transformam em identidade.**
+
+Microtexto:
+
+VISUAL EXPERIMENTS / SELECTED WORK
+
+O portfólio deverá permanecer como uma das principais áreas comerciais do website.
+
+Utilizar as artes reais já importadas.
+
+Preservar também a pasta original disponibilizada:
+
+https://drive.google.com/drive/folders/1fdt4HZSNtfp2d9BiHlLhoslUs2Xr-Clm?usp=sharing
+
+### Novo tratamento visual
+
+- Galeria editorial premium.
+- Imagens grandes.
+- Bordas discretas.
+- Fundo preto.
+- Numerações técnicas.
+- Categorias organizadas.
+- Animações de revelação por máscara.
+- Efeito de zoom suave no hover.
+- Iluminação roxa nas bordas durante a interação.
+- Transição refinada ao abrir projetos.
+- Novos botões de visualização.
+
+Não aplicar filtros roxos sobre as artes.
+
+Não modificar as cores originais dos projetos.
+
+Preservar a proporção das imagens.
+
+Evitar recortes inadequados dos logotipos e materiais.
+
+### Correção obrigatória dos logotipos
+
+Remover da renderização os arquivos de logotipos sem fundo.
+
+Manter somente as versões que possuem fundo próprio incorporado ao arquivo.
+
+Quando houver duas versões do mesmo logotipo, priorizar a versão com fundo próprio.
+
+Não criar fundos artificiais para compensar arquivos transparentes.
+
+Não excluir permanentemente os arquivos originais do projeto.
+
+Apenas retirar as versões inadequadas da galeria publicada.
+
+### Remover seção duplicada
+
+A seção de portfólio horizontal apresentada anteriormente, que exibia os projetos de camisas antes da galeria principal, deverá permanecer removida.
+
+Não recriar essa seção.
+
+Manter apenas uma galeria principal completa e bem organizada.
+
+---
+
+## 15 — SEÇÃO DE IMPACTO TIPOGRÁFICO
+
+Criar ou refinar a seção de impacto visual utilizando a frase:
+
+**CRIATIVIDADE NÃO É ACASO.**
+
+**ESTÁ NO NOSSO DNA.**
+
+Utilizar tipografia monumental.
+
+Alternar texto branco, roxo e palavras contornadas.
+
+Adicionar uma estrutura helicoidal abstrata ao fundo, com baixa opacidade.
+
+A estrutura poderá ser construída com SVG, Canvas ou uma composição leve.
+
+Implementar animação de revelação progressiva das palavras conforme a rolagem.
+
+A seção deve transmitir força visual sem prejudicar a leitura.
+
+---
+
+## 16 — PROCESSO CRIATIVO
+
+Transformar a seção de processo em uma experiência inspirada em etapas de desenvolvimento criativo.
+
+Título:
+
+**Toda grande identidade começa com uma ideia.**
+
+Etapas:
+
+01 — CONEXÃO
+
+02 — DIREÇÃO CRIATIVA
+
+03 — DESENVOLVIMENTO
+
+04 — REFINAMENTO E ENTREGA
+
+Criar uma linha de conexão visual inspirada na estrutura do DNA.
+
+À medida que o visitante rola a página, os pontos de cada etapa deverão ser iluminados progressivamente em roxo.
+
+Adicionar animações de:
+
+- Conexão entre pontos.
+- Revelação de textos.
+- Iluminação sequencial.
+- Movimento suave de elementos gráficos.
+
+Não utilizar uma timeline genérica com círculos excessivamente grandes.
+
+O resultado deve parecer um sistema de desenvolvimento visual sofisticado.
+
+---
+
+## 17 — SOBRE A AGÊNCIA
+
+Microtexto:
+
+ABOUT THE LAB
+
+Título:
+
+**Um laboratório de ideias. Um estúdio de experiências visuais.**
+
+Manter as informações institucionais verdadeiras da Agency VisionLabs.
+
+Criar uma composição assimétrica, com tipografia editorial e elementos tridimensionais secundários.
+
+Utilizar o DNA como referência gráfica, mas sem repetir exatamente o mesmo elemento monumental da Hero Section.
+
+Explorar detalhes como:
+
+- Segmentos de hélice.
+- Pontos conectados.
+- Formas translúcidas.
+- Fragmentos de estrutura.
+- Linhas de construção.
+
+Não utilizar fotografias fictícias da equipe.
+
+Não inventar números de clientes, anos de experiência, certificações ou premiações.
+
+---
+
+## 18 — FORMULÁRIO E CONTATO
+
+Redesenhar o formulário existente.
+
+Título:
+
+**Vamos combinar nossas ideias?**
+
+Subtítulo:
+
+O próximo grande projeto começa com uma conexão.
+
+Aplicar:
+
+- Fundo escuro.
+- Campos com bordas discretas.
+- Labels legíveis.
+- Cantos arredondados.
+- Foco roxo.
+- Microinterações suaves.
+- Validação funcional.
+- Botão principal com o novo design.
+
+Preservar o encaminhamento das informações para o WhatsApp.
+
+Número oficial:
+
+(11) 96850-2169
+
+Link:
+
+https://wa.me/5511968502169
+
+Instagram:
+
+https://www.instagram.com/agency_visionlabs/
+
+Não alterar os contatos comerciais.
+
+Testar todos os links.
+
+---
+
+## 19 — CTA FINAL
+
+Criar uma seção final cinematográfica.
+
+Headline:
+
+**GRANDES IDEIAS.**
+
+**UM NOVO DNA VISUAL.**
+
+Subtítulo:
+
+Vamos transformar a identidade da sua marca?
+
+Botão:
+
+Iniciar meu projeto ↗
+
+Utilizar uma composição abstrata com fragmentos de DNA, iluminação roxa e partículas discretas.
+
+O fundo deverá apresentar profundidade e sofisticação.
+
+A seção deve encerrar a narrativa criativa do website com impacto visual e uma chamada comercial clara.
+
+---
+
+## 20 — RODAPÉ
+
+Redesenhar o rodapé seguindo o novo sistema visual.
+
+Utilizar:
+
+- Fundo preto profundo.
+- Logotipo oficial.
+- Linhas divisórias sutis.
+- Textos brancos e cinzas.
+- Detalhes roxos.
+- Links de navegação.
+- Instagram.
+- WhatsApp.
+- Direitos autorais.
+
+Adicionar a assinatura conceitual:
+
+CREATIVITY IS IN OUR DNA.
+
+Ou:
+
+LABORATORY OF IDEAS.
+
+Não adicionar informações comerciais não fornecidas.
+
+---
+
+## 21 — SISTEMA GLOBAL DE MOTION DESIGN
+
+As animações deverão ser consistentes em todo o website.
+
+Utilizar preferencialmente GSAP e ScrollTrigger, preservando as integrações existentes.
+
+Implementar:
+
+### Text Reveal
+
+Revelação de títulos por linhas e palavras.
+
+### Mask Reveal
+
+Revelação das imagens do portfólio através de máscaras animadas.
+
+### Parallax
+
+Movimento de camadas gráficas em diferentes velocidades.
+
+### Stagger
+
+Entrada sequencial de cards, textos e elementos.
+
+### Animated Connections
+
+Linhas e pontos conectando-se progressivamente.
+
+### Glow Interactions
+
+Iluminação roxa controlada durante interações.
+
+### Mouse Tracking
+
+Movimentos discretos de iluminação ou perspectiva em resposta ao cursor.
+
+### Smooth Scroll
+
+Rolagem suave, natural e sem bloqueios.
+
+### Section Transitions
+
+Transições de iluminação e profundidade entre as seções.
+
+### DNA Motion
+
+Utilização de referências à dupla hélice em pequenos elementos gráficos ao longo do site.
+
+Não repetir a mesma animação em todos os blocos.
+
+Criar movimentos com propósito visual.
+
+---
+
+## 22 — PERFORMANCE DO DNA E DOS EFEITOS 3D
+
+O DNA deve ser impressionante, mas não pode comprometer a utilização do website.
+
+Aplicar:
+
+- Limite de device pixel ratio conforme a capacidade do dispositivo.
+- Geometria otimizada.
+- Reutilização de materiais.
+- Quantidade controlada de partículas.
+- Instancing quando necessário.
+- Post-processing moderado.
+- Bloom seletivo.
+- Lazy loading dos recursos tridimensionais.
+- Suspensão da renderização quando a Hero estiver fora da área visível.
+- Suspensão quando a aba estiver inativa.
+- Limpeza de listeners, animações e recursos WebGL.
+- Alternativa estática para falhas de renderização.
+
+Não utilizar múltiplas cenas tridimensionais pesadas simultaneamente.
+
+Evitar efeitos de iluminação que prejudiquem dispositivos móveis.
+
+Caso a renderização 3D não seja compatível com determinado dispositivo, apresentar uma versão visual estática de alta qualidade, mantendo o conceito aprovado.
+
+---
+
+## 23 — RESPONSIVIDADE
+
+Desenvolver uma composição específica para cada tamanho de tela.
+
+### Desktop
+
+- Hero em duas áreas.
+- Tipografia monumental.
+- DNA grande e tridimensional.
+- Elementos técnicos.
+- Botões lado a lado.
+- Animações completas.
+
+### Tablet
+
+- Ajustar o DNA proporcionalmente.
+- Reduzir elementos técnicos secundários.
+- Manter leitura confortável.
+- Preservar a atmosfera visual.
+
+### Mobile
+
+- Header compacto.
+- Headline bem dimensionada.
+- DNA destacado, posicionado acima, abaixo ou atrás do conteúdo conforme a composição.
+- Botões empilhados quando necessário.
+- Efeitos simplificados.
+- Navegação natural.
+- Portfólio totalmente funcional.
+- Sem overflow horizontal.
+- Sem textos sobrepostos.
+- Sem elementos fora da área de interação.
+
+O site mobile deve manter a mesma qualidade estética do desktop.
+
+Testar especialmente no navegador interno do Instagram.
+
+---
+
+## 24 — REGRAS DE PRESERVAÇÃO
+
+Preservar:
+
+- Logotipo original em SVG.
+- Projetos reais da agência.
+- Informações comerciais.
+- WhatsApp.
+- Instagram.
+- Formulários funcionais.
+- Categorias válidas do portfólio.
+- SEO existente.
+- Funcionalidades aprovadas.
+
+Não reintroduzir:
+
+- Planeta Saturno.
+- Anéis planetários.
+- Temática astronômica.
+- Barra de progresso no topo.
+- Seção duplicada de portfólio.
+- Logotipos transparentes na galeria.
+- Botões antigos inconsistentes.
+
+Não criar conteúdo fictício.
+
+Não utilizar a marca recriada da imagem conceitual no lugar do SVG original.
+
+---
+
+## 25 — ORDEM TÉCNICA DE IMPLEMENTAÇÃO
+
+Execute as seguintes etapas:
+
+1. Inspecionar a arquitetura atual do projeto.
+2. Identificar os componentes, estilos, bibliotecas e animações existentes.
+3. Criar um ponto de restauração antes do redesign.
+4. Analisar cuidadosamente a imagem de referência aprovada.
+5. Atualizar o Design System global.
+6. Reconstruir os componentes de botões.
+7. Atualizar o header.
+8. Remover a composição astronômica.
+9. Desenvolver o DNA tridimensional.
+10. Implementar o loop contínuo.
+11. Integrar a animação ao scroll.
+12. Reconstruir a Hero Section.
+13. Atualizar as demais seções.
+14. Refinar o portfólio.
+15. Atualizar formulários e CTAs.
+16. Revisar a versão mobile.
+17. Otimizar performance.
+18. Realizar testes completos.
+19. Gerar screenshots para comparação com a imagem de referência.
+20. Corrigir todas as inconsistências encontradas.
+
+Não interromper a implementação após produzir apenas um planejamento.
+
+Realizar as alterações efetivamente no código.
+
+---
+
+## 26 — AUDITORIA VISUAL FINAL
+
+Antes de considerar o redesign concluído, comparar a versão implementada com a imagem anexada.
+
+Verificar:
+
+- Fidelidade da composição visual.
+- Tipografia.
+- Escala da headline.
+- Profundidade do fundo.
+- Intensidade do roxo.
+- Qualidade tridimensional do DNA.
+- Material translúcido.
+- Posicionamento do DNA.
+- Loop contínuo.
+- Formato dos botões.
+- Iluminação dos botões.
+- Estilo do header.
+- Elementos técnicos.
+- Espaçamentos.
+- Consistência das demais seções.
+- Responsividade.
+- Performance.
+- Funcionamento de todos os CTAs.
+
+Se o resultado estiver visualmente distante da imagem de referência, continuar refinando antes de finalizar.
+
+Não considerar suficiente apenas trocar a cor do fundo ou adicionar um ícone de DNA.
+
+O redesign deve transformar a experiência visual de todo o website.
+
+---
+
+## 27 — RESULTADO FINAL ESPERADO
+
+Entregar um website completo, funcional, responsivo, premium, imersivo e visualmente memorável.
+
+A Agency VisionLabs deverá possuir uma linguagem visual própria, inspirada em um laboratório criativo digital.
+
+A imagem anexada é o padrão de qualidade visual desejado.
+
+O DNA deverá ser um símbolo recorrente da identidade do website.
+
+Os botões deverão seguir integralmente o novo padrão arredondado, com acabamento roxo premium.
+
+As animações deverão prender a atenção através da qualidade visual, sem dificultar a navegação.
+
+O resultado deve parecer desenvolvido por um estúdio criativo internacional especializado em experiências digitais.
+
+Não entregar um template genérico.
+
+Não entregar apenas um protótipo.
+
+Não entregar somente uma Hero Section modificada.
+
+**Redefina o conceito visual de todo o website.**
+
+**AGENCY VISIONLABS — CREATIVITY IS IN OUR DNA.**
+
+Inicie imediatamente a implementação no projeto existente.

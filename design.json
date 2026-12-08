@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T13:48:30.000Z",
+  "title": "Design System: Agency VisionLabs",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "Deep Lab Black", "canonical": "#08080C", "tonalRamp": ["#08080C", "#101016", "#15151D", "#24242E", "#4A4A55", "#7B7B85", "#A1A1AA", "#FFFFFF"] },
+      "signal-purple": { "role": "primary", "displayName": "Signal Purple", "canonical": "#9D4EDD", "tonalRamp": ["#23063D", "#3C096C", "#5A189A", "#7B2CBF", "#9D4EDD", "#B96AF1", "#C77DFF", "#E9D5FF"] },
+      "lilac": { "role": "secondary", "displayName": "Soft Lilac", "canonical": "#C77DFF", "tonalRamp": ["#2F0B4C", "#581B87", "#7B2CBF", "#9D4EDD", "#C77DFF", "#D9A7FF", "#E9D5FF", "#FAF5FF"] }
+    },
+    "motion": [
+      { "name": "reveal", "value": "opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)", "purpose": "Entradas de leitura por viewport." },
+      { "name": "hover", "value": ".25s ease", "purpose": "Feedback de links, CTA e portfólio." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "560px" },
+      { "name": "tablet", "value": "900px" }
+    ]
+  },
+  "components": [
+    { "name": "Primary Button", "kind": "button", "refersTo": "button-primary", "description": "CTA branco que vira lilás no hover.", "html": "<button class=\"ds-btn-primary\">INICIAR MEU PROJETO</button>", "css": ".ds-btn-primary { background:#fff; color:#08080c; padding:0 22px; height:48px; border:0; border-radius:0; font:600 12px Inter,sans-serif; transition:background .25s,transform .25s; } .ds-btn-primary:hover { background:#c77dff; transform:translateY(-2px); } .ds-btn-primary:focus-visible { outline:2px solid #c77dff; outline-offset:4px; }" },
+    { "name": "Editorial Navigation", "kind": "nav", "refersTo": "navigation", "description": "Logo, links compactos e CTA alinhados em uma linha.", "html": "<nav class=\"ds-nav\"><a href=\"#portfolio\">Portfólio</a></nav>", "css": ".ds-nav a { color:#a1a1aa; font:13px Inter,sans-serif; transition:color .25s; } .ds-nav a:hover,.ds-nav a:focus-visible { color:#fff; }" },
+    { "name": "Underline Field", "kind": "input", "refersTo": "input", "description": "Campo de briefing transparente com sublinhado.", "html": "<input class=\"ds-input\" placeholder=\"Nome\" />", "css": ".ds-input { width:100%; background:transparent; color:#fff; border:0; border-bottom:1px solid rgba(255,255,255,.14); border-radius:0; padding:10px 0 12px; font:16px Inter,sans-serif; } .ds-input:focus { outline:0; border-color:#c77dff; }" }
+  ],
+  "narrative": {
+    "northStar": "Laboratório visual",
+    "overview": "A Agency VisionLabs apresenta design como matéria em transformação. O preto profundo é o ambiente de trabalho; a luz roxa marca os pontos de intenção.",
+    "keyCharacteristics": ["Preto e roxo institucional", "Tipografia monumental", "Portfólio real como prova", "Motion que orienta"],
+    "rules": [{ "name": "The Purple Signal Rule", "body": "Roxo aparece para orientar, destacar ou identificar.", "section": "colors" }],
+    "dos": ["Do manter as artes reais no centro", "Do respeitar foco, teclado e reduced motion"],
+    "donts": ["Don't inventar prova social", "Don't transformar a interface em dashboard ou game"]
+  }
+}

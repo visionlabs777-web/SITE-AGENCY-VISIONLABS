@@ -1,0 +1,738 @@
+# MASTER PROMPT — AGENCY VISIONLABS
+
+## 01. CONTEXTO E OBJETIVO DO PROJETO
+
+Atue como uma equipe multidisciplinar composta por um diretor criativo, UI/UX Designer sênior, especialista em Motion Design, desenvolvedor Full Stack sênior e especialista em experiências digitais de alto padrão.
+
+Desenvolva um website institucional completo, premium, imersivo, altamente profissional e responsivo para a agência de design **Agency VisionLabs**.
+
+O projeto não deverá parecer um template convencional ou um website gerado automaticamente por inteligência artificial.
+
+O objetivo é criar uma experiência digital memorável, que demonstre a qualidade criativa da agência desde o primeiro segundo, estimule a exploração do portfólio, aumente o tempo de permanência dos visitantes e converta potenciais clientes em solicitações de orçamento pelo WhatsApp.
+
+O website precisa funcionar como uma vitrine da própria capacidade criativa da agência.
+
+## 02. INFORMAÇÕES OFICIAIS
+
+Nome: Agency VisionLabs
+
+Segmento: Agência de Design
+
+Idioma principal: Português do Brasil
+
+Instagram:
+https://www.instagram.com/agency_visionlabs/
+
+Usuário do Instagram:
+@agency_visionlabs
+
+WhatsApp:
+(11) 96850-2169
+
+Link direto:
+https://wa.me/5511968502169
+
+Mensagem automática para contato:
+
+Olá! Conheci a Agency VisionLabs através do site e gostaria de solicitar um orçamento para um projeto.
+
+Portfólio oficial:
+https://drive.google.com/drive/folders/1fdt4HZSNtfp2d9BiHlLhoslUs2Xr-Clm?usp=sharing
+
+Logotipo oficial:
+Utilizar obrigatoriamente o arquivo logo.svg fornecido junto ao projeto.
+
+Referência principal:
+https://nuplaydesigner.com/
+
+## 03. ANÁLISE DA REFERÊNCIA E DOS ARQUIVOS
+
+Antes de iniciar a implementação:
+
+- Acesse e analise o website da Nuplay Designer.
+- Estude sua hierarquia visual, estrutura comercial, navegação, apresentação dos serviços, portfólio e chamadas para ação.
+- Analise a experiência de navegação no desktop e celular.
+- Identifique oportunidades de aprimoramento visual e funcional.
+- Analise o arquivo SVG oficial da Agency VisionLabs.
+- Acesse a pasta de portfólio disponibilizada no Google Drive.
+- Identifique todos os arquivos e organize os projetos em categorias.
+- Preserve a qualidade e as proporções originais das artes.
+- Identifique possíveis sequências de carrosséis, identidades visuais e projetos relacionados.
+- Verifique todas as ferramentas, skills e recursos disponíveis antes de implementar o projeto.
+
+Caso não seja possível acessar o Google Drive, informe exatamente qual é o impedimento e prepare a estrutura para importação local das imagens.
+
+Não copie códigos, textos, mascotes, logotipos ou materiais proprietários da referência.
+
+Crie uma experiência original para a Agency VisionLabs, utilizando a referência apenas como orientação de estrutura e qualidade.
+
+## 04. CONCEITO CRIATIVO
+
+Conceito central:
+
+**BEYOND DESIGN — ALÉM DO DESIGN.**
+
+A Agency VisionLabs deve ser apresentada como um laboratório criativo, onde ideias são transformadas em soluções visuais impactantes.
+
+A experiência deve combinar:
+
+- Creative Studio.
+- Digital Design Agency.
+- Futuristic Minimalism.
+- Editorial Design.
+- Cinematic Web Experience.
+- Premium Dark Mode.
+- Experimental Typography.
+- Interactive Motion Design.
+- Awwwards-inspired Web Design.
+
+A personalidade visual deve transmitir inovação, criatividade, exclusividade, confiança e profissionalismo.
+
+Construir uma estética futurista sofisticada, sem transformar o website em uma interface de jogo, plataforma de criptomoedas ou dashboard tecnológico.
+
+## 05. IDENTIDADE VISUAL
+
+Utilizar as cores extraídas da logomarca original.
+
+Paleta principal:
+
+- Preto profundo: #08080C
+- Preto secundário: #101016
+- Superfícies: #15151D
+- Roxo escuro institucional: #3C096C
+- Roxo institucional: #5A189A
+- Roxo complementar: #7B2CBF
+- Roxo de destaque: #9D4EDD
+- Lilás complementar: #C77DFF
+- Branco: #FFFFFF
+- Cinza para textos secundários: #A1A1AA
+
+Os tons #3C096C e #5A189A são provenientes do SVG oficial.
+
+As demais cores são complementares e devem ser utilizadas de maneira controlada.
+
+O preto deverá ser predominante, permitindo que as cores das artes do portfólio se destaquem.
+
+Utilizar roxo estrategicamente em:
+
+- Botões.
+- Detalhes gráficos.
+- Elementos interativos.
+- Títulos selecionados.
+- Indicadores de navegação.
+- Iluminação ambiental sutil.
+- Animações de transição.
+
+Evitar:
+
+- Neon excessivo.
+- Degradês exagerados.
+- Glassmorphism em todos os elementos.
+- Cards genéricos.
+- Bordas excessivamente arredondadas.
+- Ícones infantis.
+- Texturas artificiais.
+- Imagens genéricas de pessoas geradas por IA.
+- Excesso de informações simultâneas.
+
+Preservar integralmente as proporções, cores e características do logotipo original.
+
+## 06. TIPOGRAFIA
+
+Utilizar uma combinação tipográfica forte e contemporânea.
+
+Sugestões:
+
+- Títulos: Space Grotesk, Sora ou Manrope.
+- Textos: Inter.
+- Informações editoriais: IBM Plex Mono.
+
+Utilizar no máximo três famílias tipográficas.
+
+Aplicar:
+
+- Headlines monumentais.
+- Títulos com tamanhos fluidos utilizando CSS clamp.
+- Contrastes entre pesos tipográficos.
+- Palavras em contorno.
+- Espaçamento editorial.
+- Textos curtos e objetivos.
+- Numeração visual das seções.
+- Pequenos textos técnicos como elementos de composição.
+
+O resultado deve transmitir a aparência de um projeto desenvolvido por um diretor de arte profissional.
+
+## 07. GRID E COMPOSIÇÃO
+
+Construir o layout utilizando grid editorial de 12 colunas no desktop, com margens proporcionais e espaçamento consistente.
+
+Diretrizes:
+
+- Área máxima de conteúdo entre 1440px e 1600px.
+- Seções amplas.
+- Aproveitamento inteligente de espaço negativo.
+- Composições assimétricas equilibradas.
+- Imagens em grandes proporções.
+- Alternância entre seções de impacto e seções de leitura.
+- Alinhamento preciso dos elementos.
+- Continuidade visual entre todas as seções.
+
+Evitar a aparência de vários blocos independentes simplesmente empilhados.
+
+O site deve funcionar como uma narrativa visual contínua.
+
+## 08. PRELOADER E ABERTURA CINEMATOGRÁFICA
+
+Criar uma animação de entrada exclusiva da Agency VisionLabs.
+
+Sequência sugerida:
+
+1. Fundo preto.
+2. Entrada suave do logotipo oficial.
+3. Revelação progressiva dos elementos da marca.
+4. Indicador minimalista de carregamento, quando necessário.
+5. Transição por máscara visual para a página inicial.
+6. Entrada sincronizada da headline e dos elementos gráficos.
+
+Duração preferencial entre 800ms e 1500ms, sem adicionar espera artificial.
+
+Executar a abertura completa somente na primeira visita da sessão.
+
+Em retornos, utilizar uma transição mais rápida.
+
+Não bloquear o acesso ao conteúdo caso a animação apresente problemas.
+
+## 09. HEADER E NAVEGAÇÃO
+
+Desenvolver um header premium, elegante e minimalista.
+
+Estrutura:
+
+- Logotipo oficial à esquerda.
+- Menu de navegação centralizado.
+- Botão comercial à direita.
+
+Itens do menu:
+
+- Início
+- Serviços
+- Portfólio
+- Sobre
+- Contato
+
+Botão principal:
+
+**Vamos conversar ↗**
+
+O botão deverá direcionar para o WhatsApp oficial.
+
+O header deverá iniciar integrado visualmente à Hero Section e assumir fundo escuro com leve transparência durante a rolagem.
+
+Implementar:
+
+- Identificação da seção atual.
+- Animação de hover nos links.
+- Navegação suave entre seções.
+- Indicador discreto de progresso da página.
+- Menu mobile animado em tela cheia.
+- Fechamento automático após selecionar uma opção.
+- Navegação por teclado.
+
+## 10. HERO SECTION — PRIMEIRA DOBRA
+
+Esta deverá ser a seção mais impactante de todo o website.
+
+Ocupar aproximadamente a altura inicial da tela.
+
+Desenvolver uma composição visual original, utilizando tipografia monumental, projetos reais do portfólio e elementos gráficos inspirados na identidade da agência.
+
+Texto superior:
+
+CREATIVE DESIGN STUDIO — AGENCY VISIONLABS
+
+Headline principal:
+
+**Transformamos ideias em experiências visuais.**
+
+Destacar visualmente a expressão “experiências visuais”.
+
+Subtítulo:
+
+Criamos identidades e soluções visuais para marcas que desejam se destacar, transmitir credibilidade e transformar sua presença no mercado.
+
+Botão principal:
+
+INICIAR MEU PROJETO ↗
+
+Botão secundário:
+
+EXPLORAR PORTFÓLIO ↓
+
+Adicionar um indicador animado de rolagem na parte inferior.
+
+### Elemento visual principal
+
+Desenvolver um elemento gráfico tridimensional ou uma composição visual abstrata exclusiva da VisionLabs.
+
+Possibilidades:
+
+- Escultura tridimensional abstrata.
+- Formas geométricas orbitais.
+- Elementos inspirados nas curvas e ângulos da logomarca.
+- Composição flutuante com artes reais da agência.
+- Estruturas metálicas com reflexos roxos sutis.
+- Elementos gráficos que reagem ao movimento do mouse.
+
+Escolher uma direção visual consistente, sem misturar todos os efeitos.
+
+O elemento deverá possuir movimentos lentos e elegantes.
+
+Caso seja utilizado WebGL ou Three.js, desenvolver uma alternativa estática otimizada para dispositivos de baixo desempenho.
+
+Não utilizar astronautas ou copiar o mascote da referência.
+
+### Animação da Hero
+
+Implementar uma sequência coordenada:
+
+- Entrada da navegação.
+- Revelação do texto superior.
+- Entrada da headline por linhas.
+- Revelação do subtítulo.
+- Entrada dos botões.
+- Movimento suave do elemento visual.
+- Parallax moderado durante a saída da seção.
+
+A primeira dobra deve causar impacto imediato.
+
+## 11. MARQUEE — FAIXA TIPOGRÁFICA ANIMADA
+
+Após a Hero Section, desenvolver uma faixa horizontal de texto infinito.
+
+Utilizar palavras como:
+
+DESIGN — BRANDING — CREATIVITY — VISUAL IDENTITY — VISIONLABS
+
+Alternar palavras preenchidas e contornadas.
+
+Adicionar pequenos símbolos gráficos inspirados na identidade visual.
+
+A velocidade poderá variar suavemente conforme a velocidade da rolagem.
+
+A animação deverá possuir loop contínuo, sem cortes ou saltos perceptíveis.
+
+## 12. PORTFÓLIO EM DESTAQUE — EXPERIÊNCIA IMERSIVA
+
+Esta deverá ser a principal seção comercial do website.
+
+Título:
+
+**Nosso trabalho fala por nós.**
+
+Texto complementar:
+
+Cada projeto nasce de uma ideia e se transforma em uma experiência visual única.
+
+Utilizar as artes reais disponíveis no Google Drive oficial.
+
+Selecionar os projetos visualmente mais impactantes para compor a galeria principal.
+
+Não inventar projetos ou clientes.
+
+### Rolagem horizontal controlada pelo scroll vertical
+
+No desktop, desenvolver uma seção horizontal utilizando GSAP ScrollTrigger.
+
+Comportamento:
+
+1. O visitante chega à seção por meio da rolagem vertical.
+2. A seção permanece temporariamente fixada na tela.
+3. Conforme o visitante continua rolando, os projetos se deslocam horizontalmente.
+4. Cada projeto entra com uma animação suave.
+5. Um indicador demonstra o progresso da galeria.
+6. Ao finalizar a apresentação, a rolagem vertical normal é retomada.
+
+A transição deverá acontecer de maneira natural.
+
+Evitar uma seção fixa excessivamente longa.
+
+Os projetos deverão ser exibidos em tamanho suficiente para que o cliente consiga observar os detalhes das artes.
+
+### Interações dos projetos
+
+Implementar:
+
+- Zoom sutil no hover.
+- Revelação da categoria.
+- Nome do projeto, quando conhecido.
+- Numeração editorial.
+- Cursor com indicação de visualização, apenas no desktop.
+- Transição animada ao abrir o projeto.
+- Navegação entre projetos.
+
+Não aplicar filtros que modifiquem as cores originais das artes.
+
+No celular, substituir a seção fixada por uma galeria horizontal com navegação natural por toque.
+
+## 13. SERVIÇOS
+
+Título:
+
+**Design para marcas que querem ir além.**
+
+Desenvolver uma composição Bento Grid personalizada, com cards assimétricos, imagens reais, numerações e elementos gráficos sofisticados.
+
+Utilizar as seguintes categorias como sugestão inicial, mantendo apenas aquelas que correspondam aos serviços efetivamente oferecidos pela agência.
+
+### 01 — Identidade Visual
+
+Construção de marcas com personalidade, consistência e posicionamento visual.
+
+Possíveis entregáveis:
+
+- Logotipo.
+- Paleta de cores.
+- Tipografia.
+- Sistema visual.
+- Manual da marca.
+
+### 02 — Social Media Design
+
+Conteúdos visuais desenvolvidos para fortalecer a presença digital das marcas.
+
+Possíveis entregáveis:
+
+- Posts.
+- Stories.
+- Carrosséis.
+- Campanhas.
+- Banners digitais.
+
+### 03 — Design Publicitário
+
+Soluções visuais para campanhas, divulgação de produtos e comunicação comercial.
+
+### 04 — Materiais Gráficos
+
+Criação de materiais de comunicação visual destinados a diferentes aplicações.
+
+### 05 — Branding
+
+Desenvolvimento de sistemas visuais que valorizam a percepção e a personalidade de uma marca.
+
+### 06 — Web Design
+
+Criação de interfaces e experiências digitais modernas, caso este serviço faça parte da agência.
+
+Cada serviço deverá apresentar:
+
+- Título.
+- Descrição objetiva.
+- Numeração.
+- Composição visual exclusiva.
+- Interação de hover.
+- Botão de orçamento.
+
+Os botões deverão abrir o WhatsApp com uma mensagem personalizada conforme o serviço selecionado.
+
+Não publicar serviços que não tenham sido confirmados pela agência.
+
+## 14. SEÇÃO DE IMPACTO TIPOGRÁFICO
+
+Criar uma seção de transição cinematográfica.
+
+Utilizar o texto:
+
+**NÃO CRIAMOS APENAS DESIGN.**
+
+**CRIAMOS IDENTIDADE.**
+
+A tipografia deverá ocupar grande parte da largura disponível.
+
+Aplicar:
+
+- Revelação progressiva por palavras.
+- Mudança de opacidade conforme a rolagem.
+- Transição entre palavras contornadas e preenchidas.
+- Deslocamento suave em diferentes velocidades.
+- Contraste entre branco, preto e roxo.
+
+O efeito deverá funcionar sem comprometer a leitura.
+
+## 15. GALERIA COMPLETA DE PROJETOS
+
+Desenvolver uma página ou seção dedicada ao portfólio completo.
+
+Título:
+
+**Explore nosso universo criativo.**
+
+Criar uma galeria editorial com diferentes proporções de imagens.
+
+Estrutura de categorias sugeridas:
+
+- Todos os projetos.
+- Identidade Visual.
+- Logotipos.
+- Social Media.
+- Carrosséis.
+- Design Publicitário.
+- Outros projetos.
+
+As categorias deverão ser definidas após a análise dos arquivos reais.
+
+Implementar:
+
+- Filtros animados.
+- Grid responsivo.
+- Layout Masonry, quando apropriado.
+- Carregamento progressivo.
+- Animações de entrada durante o scroll.
+- Visualização ampliada das artes.
+- Navegação por teclado.
+- Navegação por toque.
+- Fechamento por ESC.
+- Botões anterior e próximo.
+
+Não cortar elementos importantes das artes.
+
+Para imagens individuais, utilizar visualização ampliada mantendo a proporção original.
+
+Para carrosséis, apresentar as imagens em sequência.
+
+Para projetos de identidade visual, permitir a apresentação de múltiplas imagens relacionadas.
+
+Quando houver informações suficientes, criar páginas individuais em:
+
+/portfolio/nome-do-projeto
+
+Cada página poderá apresentar:
+
+- Nome do projeto.
+- Categoria.
+- Imagem principal.
+- Conceito visual.
+- Galeria completa.
+- Projetos relacionados.
+- Chamada para orçamento.
+
+Não inventar briefing, resultados, informações comerciais ou conceitos de projetos que não foram fornecidos.
+
+## 16. TRATAMENTO DOS ARQUIVOS DO GOOGLE DRIVE
+
+Utilizar exclusivamente os materiais autorizados disponibilizados pela agência.
+
+Procedimento:
+
+1. Acessar a pasta oficial.
+2. Identificar todos os arquivos compatíveis.
+3. Organizar por projeto e categoria.
+4. Identificar arquivos duplicados.
+5. Preservar os originais.
+6. Gerar versões otimizadas para web.
+7. Produzir miniaturas de qualidade.
+8. Criar um manifesto estruturado de projetos.
+9. Importar os materiais para o armazenamento do website.
+10. Verificar se todas as imagens carregam corretamente após a publicação.
+
+Não depender exclusivamente de links temporários ou previews do Google Drive.
+
+Preferir arquivos armazenados localmente ou em um serviço de armazenamento adequado.
+
+Converter cópias para WebP ou AVIF quando apropriado, preservando arquivos SVG e transparências quando necessárias.
+
+Não aplicar marcas-d'água.
+
+Não alterar textos, logotipos, composições ou informações presentes nas artes.
+
+## 17. SOBRE A AGENCY VISIONLABS
+
+Desenvolver uma seção institucional visualmente sofisticada.
+
+Título:
+
+**Criatividade é a nossa visão. Design é a nossa linguagem.**
+
+Texto institucional sugerido:
+
+A Agency VisionLabs é uma agência de design dedicada a transformar ideias em soluções visuais que comunicam, conectam e valorizam marcas.
+
+Acreditamos que um bom design vai além da estética. Ele transmite personalidade, fortalece a percepção de valor e cria conexões entre empresas e pessoas.
+
+Cada projeto é uma oportunidade de transformar conceitos em experiências visuais únicas.
+
+Nosso propósito é desenvolver soluções criativas para marcas que desejam construir uma presença visual consistente e marcante.
+
+Utilizar elementos gráficos relacionados à identidade da agência e trabalhos reais como apoio visual.
+
+Não gerar fotografias fictícias da equipe.
+
+Não inventar:
+
+- Número de clientes.
+- Anos de experiência.
+- Premiações.
+- Certificações.
+- Quantidade de projetos.
+- Estrutura da equipe.
+- Resultados financeiros.
+
+Caso esses dados sejam fornecidos posteriormente, permitir sua inclusão.
+
+## 18. PROCESSO CRIATIVO INTERATIVO
+
+Título:
+
+**Da primeira ideia ao resultado final.**
+
+Apresentar quatro etapas como proposta de fluxo de trabalho, mantendo o conteúdo configurável para refletir a operação real da agência.
+
+01 — Conexão
+
+Entendemos o projeto, as necessidades e os objetivos da marca.
+
+02 — Direção Criativa
+
+Definimos conceitos, referências e caminhos visuais.
+
+03 — Desenvolvimento
+
+Transformamos a estratégia em uma solução visual personalizada.
+
+04 — Refinamento e Entrega
+
+Ajustamos os detalhes e preparamos os materiais finais conforme o escopo contratado.
+
+Desenvolver uma timeline com uma linha animada que progride conforme o visitante rola a página.
+
+Os números poderão ser apresentados em grandes dimensões, com animações de revelação.
+
+Cada etapa deverá possuir uma composição visual diferente, porém coerente com as demais.
+
+## 19. DIFERENCIAIS DA AGÊNCIA
+
+Título:
+
+**Mais do que aparência. Uma visão criativa.**
+
+Apresentar os seguintes valores como posicionamento da marca:
+
+- Criatividade com propósito.
+- Identidade visual consistente.
+- Atenção aos detalhes.
+- Design personalizado.
+- Comunicação visual estratégica.
+- Qualidade estética.
+
+Evitar promessas comerciais que não possam ser comprovadas.
+
+Utilizar uma composição editorial, sem recorrer a uma grade genérica de ícones e cards repetitivos.
+
+## 20. AVALIAÇÕES E PROVA SOCIAL
+
+Preparar uma seção para avaliações reais de clientes.
+
+Permitir:
+
+- Nome do cliente.
+- Empresa.
+- Serviço contratado.
+- Depoimento.
+- Fotografia autorizada.
+- Avaliação.
+
+Não criar depoimentos fictícios.
+
+Não copiar avaliações do site de referência.
+
+Enquanto não houver depoimentos reais fornecidos, ocultar completamente a seção.
+
+A mesma regra deverá ser aplicada a logotipos de clientes e marcas parceiras.
+
+## 21. FORMULÁRIO DE ORÇAMENTO
+
+Desenvolver uma experiência de solicitação de orçamento simples e profissional.
+
+Título:
+
+**Sua próxima grande ideia começa aqui.**
+
+Campos:
+
+- Seu nome.
+- Nome da empresa, opcional.
+- Qual serviço você procura?
+- Conte um pouco sobre seu projeto.
+- Prazo desejado, opcional.
+- Faixa de investimento, opcional.
+
+Permitir selecionar a opção:
+
+Ainda não sei. Preciso de orientação.
+
+O formulário poderá utilizar uma interface dividida em etapas curtas, evitando uma quantidade excessiva de campos simultâneos.
+
+Ao concluir, formatar as informações em uma mensagem e abrir o WhatsApp oficial da agência.
+
+Modelo:
+
+Olá, Agency VisionLabs! Gostaria de solicitar um orçamento.
+
+Nome:
+Empresa:
+Serviço:
+Descrição do projeto:
+Prazo:
+Investimento estimado:
+
+Utilizar:
+
+https://wa.me/5511968502169
+
+Codificar corretamente os textos da mensagem.
+
+Validar os campos obrigatórios.
+
+Não simular envio bem-sucedido antes de abrir o WhatsApp.
+
+Não exigir cadastro ou login do visitante.
+
+## 22. FAQ — PERGUNTAS FREQUENTES
+
+Desenvolver um accordion minimalista com animações suaves.
+
+Perguntas sugeridas:
+
+- Como faço para solicitar um orçamento?
+- Quais serviços a Agency VisionLabs oferece?
+- Como funciona o processo de criação?
+- Qual é o prazo de entrega?
+- Posso solicitar alterações no projeto?
+- Como receberei os arquivos finais?
+- Quais são as formas de pagamento?
+
+As respostas relacionadas a prazos, pagamentos, alterações e formatos de entrega deverão orientar o cliente a consultar as condições específicas do orçamento enquanto essas políticas não forem fornecidas.
+
+Não inventar regras comerciais.
+
+## 23. CALL TO ACTION FINAL
+
+Criar uma seção final cinematográfica, com grande impacto visual.
+
+Texto principal:
+
+**GRANDES IDEIAS MERECEM GRANDES VISUAIS.**
+
+Subtítulo:
+
+Vamos transformar a sua visão em algo extraordinário?
+
+Botão principal:
+
+VAMOS CRIAR JUNTOS ↗
+
+Direcionar para:
+
+https://wa.me/5511968502169
+
+Criar um fundo abstrato animado, utilizando formas

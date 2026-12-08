@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-labelledby="title desc">
+  <title id="title">Bandeira do Brasil</title>
+  <desc id="desc">Campo verde com losango amarelo, esfera azul, faixa branca e estrelas.</desc>
+  <rect width="200" height="140" rx="10" fill="#009b3a"/>
+  <path d="M100 10 190 70 100 130 10 70Z" fill="#ffdf00"/>
+  <circle cx="100" cy="70" r="34" fill="#002776"/>
+  <path d="M67 58c18-9 43-10 67 0 2 1 3 3 2 5-1 2-3 3-5 2-22-9-43-9-61-1-2 1-4 0-5-2-1-2 0-4 2-4Z" fill="#fff"/>
+  <g fill="#fff">
+    <path id="star" d="m0-3 0.8 1.1 1.3.1-1 .9.3 1.3L0-0.3l-1.4.7.3-1.3-1-.9 1.3-.1Z"/>
+    <use href="#star" x="83" y="55"/><use href="#star" x="92" y="58"/><use href="#star" x="102" y="57"/><use href="#star" x="112" y="60"/><use href="#star" x="121" y="65"/>
+    <use href="#star" x="78" y="64"/><use href="#star" x="88" y="67"/><use href="#star" x="98" y="65"/><use href="#star" x="108" y="68"/><use href="#star" x="118" y="72"/><use href="#star" x="128" y="75"/>
+    <use href="#star" x="80" y="76"/><use href="#star" x="90" y="78"/><use href="#star" x="100" y="76"/><use href="#star" x="110" y="80"/><use href="#star" x="120" y="84"/><use href="#star" x="130" y="86"/>
+    <use href="#star" x="84" y="88"/><use href="#star" x="94" y="90"/><use href="#star" x="104" y="88"/><use href="#star" x="114" y="92"/><use href="#star" x="124" y="94"/>
+    <use href="#star" x="92" y="99"/><use href="#star" x="102" y="98"/><use href="#star" x="112" y="101"/><use href="#star" x="122" y="103"/>
+  </g>
+</svg>

@@ -1,0 +1,134 @@
+AJUSTE FINAL — HERO SECTION COM FIDELIDADE MÁXIMA À REFERÊNCIA
+
+O resultado atual ainda NÃO está parecido com a imagem de referência anexada.
+
+Pare de reinterpretar o conceito livremente e faça uma reconstrução visual com máxima fidelidade à referência enviada.
+
+### OBJETIVO
+A Hero Section precisa ficar visualmente o mais próxima possível da imagem anexada em:
+
+- composição;
+- escala;
+- enquadramento;
+- iluminação;
+- densidade visual;
+- profundidade;
+- atmosfera;
+- material do DNA;
+- formato dos botões;
+- posicionamento dos elementos;
+- intensidade do roxo;
+- equilíbrio entre texto e elemento 3D.
+
+### O QUE ESTÁ ERRADO NO RESULTADO ATUAL
+- O DNA está fino e sem imponência.
+- O DNA não tem o mesmo material cristalino premium da referência.
+- O glow roxo está fraco.
+- O enquadramento do DNA está diferente.
+- A composição do lado direito está simplificada demais.
+- Os painéis técnicos estão fracos ou mal posicionados.
+- A hero não transmite o mesmo impacto visual da referência.
+
+### O QUE FAZER AGORA
+
+#### 1. RECONSTRUIR A HERO COM BASE NA REFERÊNCIA
+Use a imagem anexada como padrão visual definitivo.
+
+Não use apenas como inspiração.
+
+Recrie a hero para ficar o mais próximo possível da referência.
+
+#### 2. DNA 3D
+Reconstrua o DNA com estas características:
+- mais espesso;
+- mais elegante;
+- mais volumétrico;
+- mais premium;
+- com aparência de cristal/vidro translúcido roxo;
+- com reflexos brancos suaves;
+- com glow violeta cinematográfico;
+- com profundidade real;
+- com mais presença visual.
+
+O DNA deve ocupar grande parte do lado direito e ter forte impacto.
+
+A geometria precisa ser refinada.
+
+As conexões internas devem parecer mais elegantes e integradas.
+
+#### 3. ENQUADRAMENTO E COMPOSIÇÃO
+A composição deve seguir a referência:
+- conteúdo textual bem forte à esquerda;
+- DNA grande e dominante à direita;
+- DNA cortando parcialmente a área visível da hero;
+- atmosfera escura com iluminação roxa;
+- distribuição parecida com a da imagem anexada.
+
+Não centralize demais o DNA.
+
+Não deixe o DNA pequeno.
+
+Não deixe o lado direito vazio.
+
+#### 4. MATERIAL E ILUMINAÇÃO
+O material do DNA deve parecer:
+- vidro polido;
+- cristal translúcido;
+- roxo luminoso;
+- sofisticado;
+- premium.
+
+Evite aparência de tubo simples, plástico ou wireframe básico.
+
+A iluminação deve ser muito mais próxima da referência:
+- fundo preto profundo;
+- bloom roxo;
+- névoa roxa;
+- brilho concentrado ao redor do DNA;
+- partículas pequenas e discretas.
+
+#### 5. ELEMENTOS TÉCNICOS
+Adicionar elementos visuais técnicos semelhantes aos da referência:
+- pequenos painéis retangulares;
+- microtextos monoespaçados;
+- linhas finas conectando o DNA aos painéis;
+- labels discretos;
+- grids sutis;
+- pequenos pontos luminosos.
+
+Esses elementos precisam parecer parte da composição, não itens aleatórios.
+
+#### 6. BOTÕES
+Refaça os botões para ficarem visualmente iguais ou muito próximos da referência:
+- botão primário roxo vibrante com glow suave;
+- cantos arredondados;
+- texto branco;
+- seta diagonal;
+- proporção elegante;
+- botão secundário escuro com borda clara discreta;
+- mesma altura e linguagem da referência.
+
+#### 7. HEADER
+O header precisa ficar mais próximo da referência em:
+- espaçamento;
+- alinhamento;
+- leveza;
+- sofisticação;
+- equilíbrio visual.
+
+#### 8. REGRA PRINCIPAL
+Não quero uma nova interpretação.
+Quero aproximação máxima da referência visual anexada.
+
+Compare continuamente o resultado com a imagem e refine até ficar muito mais próximo.
+
+### ENTREGA ESPERADA
+A nova hero precisa parecer claramente baseada na imagem anexada, com:
+- mais impacto;
+- mais fidelidade;
+- mais refinamento;
+- mais glow roxo;
+- mais qualidade no DNA;
+- melhor composição geral.
+
+Se o resultado ainda estiver distante da referência, continue refinando antes de finalizar.
