@@ -97,6 +97,22 @@ export default function Home() {
     window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
   }
 
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    const onResize = () => {
+      if (window.innerWidth > 900) setMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("resize", onResize);
+    };
+  }, [menuOpen]);
+
   const navItems = [["nav.home", "inicio"], ["nav.services", "servicos"], ["nav.portfolio", "portfolio"], ["nav.about", "sobre"], ["nav.contact", "contato"]] as const;
 
   return (
@@ -104,7 +120,7 @@ export default function Home() {
       <div className="intro-screen" aria-hidden="true"><img src="/assets/logo.svg" alt="" /><span>{t("intro")}</span></div>
       <header className={`site-header ${menuOpen ? "menu-is-open" : ""}`}>
         <a className="brand-lockup" href="#inicio" aria-label="Agency VisionLabs — início"><img src="/assets/logo.svg" alt="Agency VisionLabs" /></a>
-        <nav className="desktop-nav" aria-label={t("nav.selectLanguage")}>{navItems.map(([key, id]) => <a key={id} href={`#${id}`}>{t(key)}</a>)}</nav>
+        <nav className="desktop-nav" aria-label="Navegação principal">{navItems.map(([key, id]) => <a key={id} href={`#${id}`}>{t(key)}</a>)}</nav>
         <div className="header-actions">
           <div className={`language-switch language-${language}`} role="group" aria-label={t("nav.selectLanguage")}>
             <span className="language-switch-track" aria-hidden="true" />
@@ -112,10 +128,10 @@ export default function Home() {
             <button type="button" className={language === "en" ? "active" : ""} aria-label={t("nav.americanEnglish")} aria-pressed={language === "en"} onClick={() => setLanguage("en")}><img src="/assets/flags/united-states.svg" alt="" /></button>
           </div>
           <a className="header-cta" href={whatsappUrl(defaultMessage)} target="_blank" rel="noreferrer">{t("nav.talk")} <ArrowUpRight size={15} /></a>
+          <button type="button" className="menu-toggle" aria-label={menuOpen ? t("nav.closeMenu") : t("nav.openMenu")} aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         </div>
-        <button className="menu-toggle" aria-label={menuOpen ? t("nav.closeMenu") : t("nav.openMenu")} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
       </header>
-      <div className={`mobile-menu ${menuOpen ? "mobile-menu-open" : ""}`}>{navItems.map(([key, id]) => <a onClick={() => setMenuOpen(false)} key={id} href={`#${id}`}>{t(key)}</a>)}<a className="button button-primary" href={whatsappUrl(defaultMessage)} target="_blank" rel="noreferrer">{t("nav.talk")} <ArrowUpRight size={16} /></a></div>
+      <div id="mobile-menu" className={`mobile-menu ${menuOpen ? "mobile-menu-open" : ""}`}>{navItems.map(([key, id]) => <a onClick={() => setMenuOpen(false)} key={id} href={`#${id}`}>{t(key)}</a>)}<a className="button button-primary" href={whatsappUrl(defaultMessage)} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>{t("nav.talk")} <ArrowUpRight size={16} /></a></div>
 
       <section id="inicio" className="hero-section">
         <div className="hero-video" aria-hidden="true"><video ref={heroVideoRef} className="hero-video-media" autoPlay loop muted playsInline preload="auto" poster="/assets/video/dna-poster.webp"><source src="/assets/video/dna-loop.webm" type="video/webm" /><source src="/assets/video/dna-loop.mp4" type="video/mp4" /></video></div>
