@@ -63,9 +63,9 @@ export default function LegalPage({ type }: LegalPageProps) {
               de uso.
             </p>
             <p>
-              Os valores exibidos na seção de pacotes são valores iniciais de referência. Todo
-              orçamento, escopo final, prazo de entrega, condições de pagamento e número de
-              alterações são formalizados diretamente pelo WhatsApp antes do início do projeto.
+              Todo orçamento, escopo final, prazo de entrega, condições de pagamento e número de
+              alterações são formalizados diretamente pelo WhatsApp antes do início do projeto, de
+              acordo com a necessidade de cada cliente.
             </p>
             <p>
               As artes exibidas no portfólio pertencem ao acervo autorizado da Agency VisionLabs e

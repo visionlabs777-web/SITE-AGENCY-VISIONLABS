@@ -1,62 +1,114 @@
 {
-  "nav": {"home":"Home","services":"Services","packages":"Packages","portfolio":"Portfolio","about":"About","contact":"Contact","talk":"Let's talk","openMenu":"Open menu","closeMenu":"Close menu","selectLanguage":"Select language","brazilianPortuguese":"Brazilian Portuguese","americanEnglish":"American English"},
+  "nav": {"home":"Home","services":"Services","packages":"Solutions","portfolio":"Portfolio","about":"About","contact":"Contact","talk":"Let's talk","openMenu":"Open menu","closeMenu":"Close menu","selectLanguage":"Select language","brazilianPortuguese":"Brazilian Portuguese","americanEnglish":"American English"},
   "intro": "loading identity / 001",
   "hero": {"eyebrow":"Beyond Design — Design Studio","title":"Logos, visual identity and social media","titleAccent":"for brands that want to sell more.","description":"We craft your brand's complete identity — logo, social media assets, custom shirts and a website with a WhatsApp button. Request a quote to receive a fixed price and timeline before starting.","start":"Request a quote on WhatsApp","explore":"Explore portfolio","scroll":"Scroll to explore","panelTop":"IDEA → FORM","panelBottom":"REFRACTION / LOOP","research":"DESIGN RESEARCH / 001","lab":"VISIONLABS / VISUAL LAB","dna":"DNA OF IDEAS","process":"CREATIVE PROCESS"},
   "marquee": {"aria":"Areas of expertise","design":"Design","branding":"Branding","creativity":"Creativity","identity":"Visual identity","vision":"VisionLabs"},
   "services": {"index":"02 / What we deliver","title":"Services built to","titleAccent":"build trust and drive sales.","note":"Every project has a clear scope, timeline and final deliverables agreed before starting. Click any service to chat on WhatsApp.","cardCta":"Request quote on WhatsApp","items":[{"title":"Visual Identity & Logo","text":"Custom logo creation, color palette, typography, brand applications and high-resolution editable files (SVG, PDF and PNG)."},{"title":"Social Media Design","text":"Feed posts, carousels and stories with a consistent visual system to attract clients on Instagram and WhatsApp."},{"title":"Web Design & Landing Pages","text":"Fast, mobile-first websites with a direct WhatsApp button focused on turning visitors into leads."},{"title":"Custom Shirts & Sublimation","text":"Exclusive artwork for custom shirts, uniforms and events, delivered print-ready for sublimation."},{"title":"Lineups & Events","text":"Promotional artwork for shows, parties, lineups and commercial campaigns with strong feed impact."},{"title":"Branding & Graphic Assets","text":"Instagram mosaics, presentations, print collateral and complete visual systems to position your brand."}],"whatsapp":"Hi! I'd like to request a quote for the {{service}} service with Agency VisionLabs."},
   "packages": {
-    "index": "03 / Packages & pricing",
-    "title": "Clear packages",
-    "titleAccent": "to start without surprises.",
-    "note": "Reference starting prices. Final quote and fixed delivery date are confirmed on WhatsApp before work begins.",
-    "from": "starting at",
-    "cta": "Choose this package on WhatsApp",
-    "whatsapp": "Hi! I'm interested in the {{package}} package ({{price}}) from Agency VisionLabs. I'd like to confirm timeline and availability.",
-    "rulesNote": "Commercial terms: [PREENCHER: deposit, payment methods, revision rounds and timeline for each package]",
+    "index": "03 / Tailored solutions",
+    "title": "Every project has its scope.",
+    "titleAccent": "Custom quote for your brand.",
+    "note": "How quoting works: tell us about your project on WhatsApp or via the briefing form; VisionLabs evaluates scope, complexity, deliverables and timeline, and returns with a fixed quote and timeline before starting.",
+    "cta": "Request a quote on WhatsApp",
+    "whatsapp": "Hi! I'd like to request a quote for {{service}} with Agency VisionLabs.",
+    "rulesNote": "Investment and timeline depend on each project's scope and are confirmed in the proposal before starting.",
     "items": [
       {
-        "name": "Start",
-        "price": "R$ 497",
-        "deadline": "Typical timeline: [PREENCHER: prazo do pacote Start]",
-        "description": "Ideal for new businesses or brands organizing their visual presence.",
+        "name": "Visual Identity & Logo",
+        "audience": "For brands launching or repositioning with credibility.",
+        "description": "We build a complete visual system so your business conveys trust across every touchpoint.",
         "features": [
           "Custom logo design",
-          "Basic visual identity (colors and typography)",
-          "Organized social media profile",
+          "Defined color palette and typography",
+          "Applications for digital and print",
           "High-resolution final files (PNG, SVG and PDF)"
         ]
       },
       {
-        "name": "Site que Vende",
-        "price": "R$ 997",
-        "deadline": "Typical timeline: [PREENCHER: prazo do pacote Site que Vende]",
-        "description": "For businesses that need to rank on Google and convert visitors on WhatsApp.",
+        "name": "Website & Landing Page",
+        "audience": "For businesses that want to rank on Google and convert on WhatsApp.",
+        "description": "We build fast, mobile-first pages focused on turning visitors into qualified leads.",
         "features": [
-          "Custom responsive landing page (mobile-first)",
-          "WhatsApp button and briefing quote form",
-          "Basic SEO structure and fast loading",
+          "Custom responsive layout (mobile-first and desktop)",
+          "Strategic CTAs and WhatsApp briefing form",
+          "Technical SEO structure for Google indexing",
           "Publishing and domain guidance"
         ]
       },
       {
-        "name": "Completo",
-        "price": "R$ 1.497",
-        "deadline": "Typical timeline: [PREENCHER: prazo do pacote Completo]",
-        "description": "Complete presence to launch or reposition your brand with impact.",
+        "name": "Full Presence & Sublimation",
+        "audience": "For operations needing branding, social media, web design or custom shirt prints.",
+        "description": "We combine visual identity, social media, web design and sublimation artwork with a consistent standard.",
         "features": [
-          "Complete visual identity + custom logo",
-          "Landing page with WhatsApp button",
-          "10 custom social media post designs",
-          "Editable and print/digital-ready final files"
+          "Visual identity and social media assets",
+          "Landing page with direct WhatsApp button",
+          "Exclusive custom shirt and sublimation artwork",
+          "Scope tailored to your project's needs"
         ]
+      }
+    ],
+    "whatsapp": "Hi! I'd like to talk about the {{service}} service with Agency VisionLabs."
+  },
+  "manifesto": {
+    "first": "We don't just create design.",
+    "second": "We create identity.",
+    "footer": "Beyond design / Since now"
+  },
+  "portfolio": {
+    "index": "04 / Archive",
+    "title": "Explore our",
+    "titleAccent": "creative universe.",
+    "note": "A selection organized from the authorized archive folders. Click any piece to enlarge the artwork and explore the visual archive.",
+    "filter": "Filter projects",
+    "all": "All",
+    "category": {
+      "CAMISAS": "SHIRTS",
+      "LINE UPs": "LINEUPS",
+      "LOGOTIPO": "LOGOS",
+      "MOSAICO": "MOSAICS",
+      "SOCIAL MEDIA": "SOCIAL MEDIA",
+      "ILUSTRAÇÃO": "ILLUSTRATION"
+    },
+    "zoom": "Enlarge {{category}} {{number}}",
+    "alt": "Portfolio artwork — {{category}} {{number}}",
+    "lightbox": "Enlarged view — {{category}} {{number}}",
+    "close": "Close view",
+    "expandedAlt": "Enlarged artwork — {{category}} {{number}}"
+  },
+  "about": {
+    "index": "05 / About",
+    "title": "Creativity is our vision.",
+    "titleAccent": "Design is our language.",
+    "lead": "Agency VisionLabs is a design studio dedicated to transforming ideas into visual solutions that communicate, connect and add value to brands.",
+    "body": "We believe good design goes beyond aesthetics. It conveys personality, strengthens perceived value and creates connections between companies and people.",
+    "link": "Meet the studio on WhatsApp",
+    "processIndex": "06 / Process",
+    "processTitle": "From the first idea",
+    "processTitleAccent": "to the final result.",
+    "steps": [
+      {
+        "title": "Connection",
+        "text": "We understand the project, its needs and the brand's goals."
+      },
+      {
+        "title": "Creative direction",
+        "text": "We define concepts, references and visual paths."
+      },
+      {
+        "title": "Development",
+        "text": "We turn strategy into a customized visual solution."
+      },
+      {
+        "title": "Refinement and delivery",
+        "text": "We adjust the details and prepare the final assets according to the scope."
       }
     ]
   },
   "manifesto": {"first":"We don't just create design.","second":"We create identity.","footer":"Beyond design / Since now"},
   "portfolio": {"index":"04 / Archive","title":"Explore our","titleAccent":"creative universe.","note":"A selection organized from the authorized archive folders. Click any piece to enlarge the artwork and use arrows to navigate.","filter":"Filter projects","all":"All","prev":"Previous piece","next":"Next piece","category":{"CAMISAS":"SHIRTS","LINE UPs":"LINEUPS","LOGOTIPO":"LOGOS","MOSAICO":"MOSAICS","SOCIAL MEDIA":"SOCIAL MEDIA","ILUSTRAÇÃO":"ILLUSTRATION"},"zoom":"Enlarge {{category}} {{number}}","alt":"Portfolio artwork — {{category}} {{number}}","lightbox":"Enlarged view — {{category}} {{number}}","close":"Close view","expandedAlt":"Enlarged artwork — {{category}} {{number}}"},
-  "about": {"index":"05 / Behind the studio","title":"Altamiro leading","titleAccent":"Agency VisionLabs.","lead":"Agency VisionLabs is the design studio led by Altamiro, focused on turning ideas into visual identities, social media designs, sublimation shirts and websites that build trust and drive sales.","body":"[PREENCHER: cidade e região de atendimento] • [PREENCHER: anos de experiência à frente da Agency VisionLabs]. Every project is handled directly from first contact to final delivery.","founderLabel":"Founder & Creative Director","founderName":"Altamiro — Agency VisionLabs","founderPhotoPlaceholder":"[PREENCHER: foto do Altamiro]","founderMeta":"Service area: [PREENCHER: cidade/região e atendimento online]","link":"Chat with Altamiro on WhatsApp","processIndex":"06 / Process","processTitle":"From the first idea","processTitleAccent":"to the final result.","steps":[{"title":"Connection","text":"We understand the project, its needs and the brand's goals."},{"title":"Creative direction","text":"We define concepts, references and visual paths."},{"title":"Development","text":"We turn strategy into a customized visual solution."},{"title":"Refinement and delivery","text":"We adjust the details and prepare the final assets according to the scope."}]},
+  "about": {"index":"05 / About VisionLabs","title":"Design with direction,","titleAccent":"process and its own identity.","lead":"Agency VisionLabs is a design studio dedicated to turning ideas into visual identities, social media designs, sublimation shirts and websites that communicate value and build trust.","body":"We believe good design goes beyond aesthetics. We work with a clear process, agreed scope before starting and a focus on tailored visual solutions for each business.","link":"Talk to VisionLabs on WhatsApp","processIndex":"06 / Process","processTitle":"From the first idea","processTitleAccent":"to the final result.","steps":[{"title":"Connection","text":"We understand the project, its needs and the brand's goals."},{"title":"Creative direction","text":"We define concepts, references and visual paths."},{"title":"Development","text":"We turn strategy into a customized visual solution."},{"title":"Refinement and delivery","text":"We adjust the details and prepare the final assets according to the scope."}]},
   "values": {"index":"07 / Point of view","title":"More than appearance.","titleAccent":"A creative vision.","items":["Purposeful creativity.","Consistent visual identity.","Attention to detail.","Tailored design.","Strategic visual communication."]},
-  "contact": {"index":"08 / Start a project","title":"Your next great","titleAccent":"idea starts here.","intro":"Tell us a little about what you are building. The next message could be the beginning of something visually extraordinary.","name":"Your name","namePlaceholder":"What should we call you?","company":"Company","optional":"optional","companyPlaceholder":"Your brand's name","service":"Which service are you looking for?","undecided":"I'm not sure yet. I need guidance.","description":"Tell us about your project","descriptionPlaceholder":"What would you like to create?","deadline":"Timeline","deadlinePlaceholder":"E.g. next month","budget":"Investment","budgetPlaceholder":"Estimated range","opened":"WhatsApp opened","submit":"Send briefing","note":"By continuing, your information will be organized into a message and you will be directed to the official WhatsApp.","whatsapp":"WhatsApp","instagram":"Instagram","faqIndex":"FAQ / before we begin","faqTitle":"Have questions?","faqs":[{"question":"How much does a project cost?","answer":"We offer starting packages from R$ 497 (Start: logo and basic identity), R$ 997 (Site que Vende: landing page with WhatsApp) and R$ 1.497 (Completo: visual identity, website and 10 social media designs). Custom projects are quoted via WhatsApp."},{"question":"What is the typical delivery timeline?","answer":"Timelines depend on the package and project complexity: [PREENCHER: prazos típicos por tipo de projeto]. The exact delivery date is agreed before starting."},{"question":"How does payment work?","answer":"[PREENCHER: regras de entrada e formas de pagamento aceitas]. Everything is agreed transparently before work begins."},{"question":"How many revisions are included?","answer":"[PREENCHER: número de rodadas de alterações incluídas em cada pacote]. Extra adjustments, if needed, are agreed in advance."},{"question":"What final files will I receive?","answer":"For logos and visual identity, you receive high-resolution and vector files (PNG, SVG and PDF). For social media and sublimation, print-ready or social-ready files. For websites, the published and configured page."},{"question":"How do I request a quote?","answer":"Click any WhatsApp button on the page or fill out the briefing form next to this FAQ to send your project details directly to our team."}]},
-  "footer": {"title":"Great ideas deserve","titleAccent":"great visuals.","cta":"Let's create together","privacy":"Privacy Policy","terms":"Terms of Use","email":"[PREENCHER: e-mail comercial]"},
+  "contact": {"index":"08 / Start a project","title":"Your next great","titleAccent":"idea starts here.","intro":"Tell us a little about what you are building. The next message could be the beginning of something visually extraordinary.","name":"Your name","namePlaceholder":"What should we call you?","company":"Company","optional":"optional","companyPlaceholder":"Your brand's name","service":"Which service are you looking for?","undecided":"I'm not sure yet. I need guidance.","description":"Tell us about your project","descriptionPlaceholder":"What would you like to create?","deadline":"Timeline","deadlinePlaceholder":"E.g. next month","budget":"Investment","budgetPlaceholder":"Estimated range","opened":"WhatsApp opened","submit":"Send briefing","note":"By continuing, your information will be organized into a message and you will be directed to the official WhatsApp.","whatsapp":"WhatsApp","instagram":"Instagram","faqIndex":"FAQ / before we begin","faqTitle":"Have questions?","faqs":[{"question":"How does quoting work?","answer":"Every project has a unique scope. Tell us what you need on WhatsApp or via the briefing form; VisionLabs evaluates complexity, deliverables and timeline, and sends a fixed proposal before starting."},{"question":"What is the delivery timeline?","answer":"Timelines depend on the service type and volume of deliverables. The exact delivery date is agreed in the proposal before work begins."},{"question":"How do payment and revisions work?","answer":"Payment terms and revision rounds are defined in the quote according to the agreed scope, with full transparency."},{"question":"What services does Agency VisionLabs offer?","answer":"We work with visual identity and logos, social media design, web design and landing pages, custom shirts and sublimation, event lineups and graphic assets."},{"question":"What final files will I receive?","answer":"For logos and visual identity, you receive high-resolution and vector files (PNG, SVG and PDF). For social media and sublimation, print-ready or social-ready files. For websites, the published and configured page."},{"question":"How do I request a quote?","answer":"Click any WhatsApp button on the page or fill out the briefing form next to this FAQ to send your project details directly to VisionLabs."}]},
+  "footer": {"title":"Great ideas deserve","titleAccent":"great visuals.","cta":"Let's create together","privacy":"Privacy Policy","terms":"Terms of Use"},
   "whatsapp": {"default":"Hi! I found Agency VisionLabs through the website and would like to request a quote for a project.","floatingLabel":"Request quote on WhatsApp","form":"Hello, Agency VisionLabs! I'd like to request a quote.\n\nName: {{name}}\nCompany: {{company}}\nService: {{service}}\nProject description: {{description}}\nTimeline: {{deadline}}\nEstimated investment: {{budget}}","notInformed":"Not informed"}
 }

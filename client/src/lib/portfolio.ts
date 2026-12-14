@@ -86,42 +86,42 @@ const rawProjects = entries.flatMap(({ folder, category, numbers: projectNumbers
   }),
 );
 
-// Contexto e entregas de destaque (nomes de clientes reais aguardando preenchimento pelo Altamiro)
+// Contexto e entregas de destaque
 const featuredContexts: Record<
   string,
   { contextPt: string; contextEn: string }
 > = {
   "/assets/portfolio/logotipo-01-jpg.webp": {
-    contextPt: "Criação de logotipo e sistema de aplicação em fundo claro e escuro. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Logo design and light/dark application system. Client: [PREENCHER: client name]",
+    contextPt: "Criação de logotipo e sistema de aplicação em fundo claro e escuro.",
+    contextEn: "Logo design and light/dark application system.",
   },
   "/assets/portfolio/logotipo-03.webp": {
-    contextPt: "Identidade visual e símbolo para posicionamento de marca. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Visual identity and brand symbol design. Client: [PREENCHER: client name]",
+    contextPt: "Identidade visual e símbolo para posicionamento de marca.",
+    contextEn: "Visual identity and brand symbol design.",
   },
   "/assets/portfolio/logotipo-05.webp": {
-    contextPt: "Desenvolvimento de logotipo com entrega em vetor e alta resolução. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Logo development with vector and high-res deliverables. Client: [PREENCHER: client name]",
+    contextPt: "Desenvolvimento de logotipo com entrega em vetor e alta resolução.",
+    contextEn: "Logo development with vector and high-res deliverables.",
   },
   "/assets/portfolio/camisas-01.webp": {
-    contextPt: "Estampa exclusiva para camisa personalizada e fechamento para sublimação. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Custom shirt artwork prepared for sublimation printing. Client: [PREENCHER: client name]",
+    contextPt: "Estampa exclusiva para camisa personalizada e fechamento para sublimação.",
+    contextEn: "Custom shirt artwork prepared for sublimation printing.",
   },
   "/assets/portfolio/camisas-02.webp": {
-    contextPt: "Arte para uniforme/camisa personalizada com foco em leitura à distância. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Custom shirt/uniform print designed for clear visibility. Client: [PREENCHER: client name]",
+    contextPt: "Arte para uniforme/camisa personalizada com foco em leitura à distância.",
+    contextEn: "Custom shirt/uniform print designed for clear visibility.",
   },
   "/assets/portfolio/social-media-01.webp": {
-    contextPt: "Peça de social media para divulgação comercial no Instagram e WhatsApp. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Social media promotional post for Instagram and WhatsApp. Client: [PREENCHER: client name]",
+    contextPt: "Peça de social media para divulgação comercial no Instagram e WhatsApp.",
+    contextEn: "Social media promotional post for Instagram and WhatsApp.",
   },
   "/assets/portfolio/social-media-02.webp": {
-    contextPt: "Criativo para campanha digital com hierarquia de oferta e chamada. Cliente: [PREENCHER: nome do cliente]",
-    contextEn: "Digital campaign creative with clear offer hierarchy. Client: [PREENCHER: client name]",
+    contextPt: "Criativo para campanha digital com hierarquia de oferta e chamada.",
+    contextEn: "Digital campaign creative with clear offer hierarchy.",
   },
   "/assets/portfolio/line-ups-01.webp": {
-    contextPt: "Arte de line-up e divulgação de evento com foco em compartilhamento. Cliente: [PREENCHER: nome do evento]",
-    contextEn: "Event lineup poster designed for social sharing. Client: [PREENCHER: event name]",
+    contextPt: "Arte de line-up e divulgação de evento com foco em compartilhamento.",
+    contextEn: "Event lineup poster designed for social sharing.",
   },
 };
 

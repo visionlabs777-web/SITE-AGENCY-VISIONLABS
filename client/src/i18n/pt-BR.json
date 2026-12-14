@@ -1,62 +1,114 @@
 {
-  "nav": {"home":"Início","services":"Serviços","packages":"Pacotes","portfolio":"Portfólio","about":"Sobre","contact":"Contato","talk":"Vamos conversar","openMenu":"Abrir menu","closeMenu":"Fechar menu","selectLanguage":"Selecionar idioma","brazilianPortuguese":"Português do Brasil","americanEnglish":"Inglês dos Estados Unidos"},
+  "nav": {"home":"Início","services":"Serviços","packages":"Soluções","portfolio":"Portfólio","about":"Sobre","contact":"Contato","talk":"Vamos conversar","openMenu":"Abrir menu","closeMenu":"Fechar menu","selectLanguage":"Selecionar idioma","brazilianPortuguese":"Português do Brasil","americanEnglish":"Inglês dos Estados Unidos"},
   "intro": "carregando identidade / 001",
   "hero": {"eyebrow":"Beyond Design — Estúdio de Design","title":"Logo, identidade visual e social media","titleAccent":"para marcas que querem vender mais.","description":"Criamos a identidade completa da sua marca — logo, artes para redes sociais, camisas e site com botão de WhatsApp. Peça seu orçamento e receba prazo e valor fechados antes de começar.","start":"Pedir orçamento no WhatsApp","explore":"Explorar portfólio","scroll":"Role para explorar","panelTop":"IDEIA → FORMA","panelBottom":"REFRAÇÃO / LOOP","research":"PESQUISA DE DESIGN / 001","lab":"VISIONLABS / LABORATÓRIO VISUAL","dna":"DNA DAS IDEIAS","process":"PROCESSO CRIATIVO"},
   "marquee": {"aria":"Áreas de atuação","design":"Design","branding":"Branding","creativity":"Criatividade","identity":"Identidade visual","vision":"VisionLabs"},
   "services": {"index":"02 / O que entregamos","title":"Serviços pensados para","titleAccent":"gerar confiança e vendas.","note":"Cada projeto tem escopo, prazo e arquivos finais definidos antes de começar. Clique em um serviço para conversar pelo WhatsApp.","cardCta":"Pedir orçamento no WhatsApp","items":[{"title":"Identidade Visual & Logotipo","text":"Criação de logo exclusivo, paleta de cores, tipografia, aplicações e entrega em arquivos editáveis e alta resolução (SVG, PDF e PNG)."},{"title":"Design para Social Media","text":"Artes para feed, carrosséis e stories com padrão visual consistente para atrair clientes no Instagram e WhatsApp."},{"title":"Web Design & Landing Pages","text":"Sites rápidos, adaptados para celular e com botão direto para o seu WhatsApp, focados em conversão."},{"title":"Camisas e Sublimação","text":"Estampas exclusivas para camisas personalizadas, uniformes e eventos, com arte final pronta para sublimação e gráfica."},{"title":"Line-ups e Eventos","text":"Peças de divulgação para shows, eventos e campanhas promocionais com leitura clara e impacto no feed."},{"title":"Branding & Materiais Gráficos","text":"Mosaicos, apresentações, materiais impressos e sistemas visuais completos para posicionar sua marca."}],"whatsapp":"Olá! Gostaria de solicitar um orçamento para o serviço de {{service}} com a Agency VisionLabs."},
   "packages": {
-    "index": "03 / Pacotes e valores",
-    "title": "Planos claros",
-    "titleAccent": "para começar sem surpresas.",
-    "note": "Valores iniciais de referência. O orçamento final e o prazo fechado são confirmados pelo WhatsApp antes do início do projeto.",
-    "from": "a partir de",
-    "cta": "Quero este pacote no WhatsApp",
-    "whatsapp": "Olá! Tenho interesse no pacote {{package}} ({{price}}) da Agency VisionLabs. Gostaria de confirmar prazo e disponibilidade.",
-    "rulesNote": "Condições comerciais: [PREENCHER: entrada, formas de pagamento, número de alterações e prazo de cada pacote]",
+    "index": "03 / Soluções sob medida",
+    "title": "Cada projeto tem um escopo.",
+    "titleAccent": "Orçamento sob medida para sua marca.",
+    "note": "Como funciona o orçamento: você conta o seu projeto pelo WhatsApp ou pelo formulário de briefing; a VisionLabs avalia escopo, complexidade, entregas e prazo e retorna com orçamento e prazo fechados antes de começar.",
+    "cta": "Solicitar orçamento no WhatsApp",
+    "whatsapp": "Olá! Gostaria de solicitar um orçamento para {{service}} com a Agency VisionLabs.",
+    "rulesNote": "O valor e o prazo dependem do escopo de cada projeto e são confirmados na proposta antes do início.",
     "items": [
       {
-        "name": "Start",
-        "price": "R$ 497",
-        "deadline": "Prazo típico: [PREENCHER: prazo do pacote Start]",
-        "description": "Ideal para quem está começando ou profissionalizando a marca agora.",
+        "name": "Identidade Visual & Logotipo",
+        "audience": "Para marcas que precisam nascer ou se reposicionar com profissionalismo.",
+        "description": "Construímos o sistema visual completo para sua empresa transmitir confiança em qualquer ponto de contato.",
         "features": [
           "Criação de logotipo exclusivo",
-          "Identidade visual básica (cores e tipografia)",
-          "Perfil organizado para redes sociais",
+          "Paleta de cores e tipografia definidas",
+          "Variações de aplicação para digital e impresso",
           "Arquivos finais em alta resolução (PNG, SVG e PDF)"
         ]
       },
       {
-        "name": "Site que Vende",
-        "price": "R$ 997",
-        "deadline": "Prazo típico: [PREENCHER: prazo do pacote Site que Vende]",
-        "description": "Para negócios que precisam de presença profissional no Google e conversão no WhatsApp.",
+        "name": "Site & Landing Page",
+        "audience": "Para negócios que querem ser encontrados no Google e converter no WhatsApp.",
+        "description": "Desenvolvemos páginas rápidas, responsivas para celular e focadas em gerar contatos qualificados.",
         "features": [
-          "Landing page personalizada e responsiva (mobile primeiro)",
-          "Botão de WhatsApp e formulário de orçamento",
-          "Estrutura básica de SEO e carregamento rápido",
-          "Publicação e orientação de domínio"
+          "Layout personalizado (mobile primeiro e desktop)",
+          "Botões estratégicos e formulário integrado ao WhatsApp",
+          "Estrutura de SEO técnico para indexação no Google",
+          "Orientação de publicação e domínio"
         ]
       },
       {
-        "name": "Completo",
-        "price": "R$ 1.497",
-        "deadline": "Prazo típico: [PREENCHER: prazo do pacote Completo]",
-        "description": "Presença completa para lançar ou reposicionar sua marca com força.",
+        "name": "Presença Completa & Sublimação",
+        "audience": "Para operações que precisam de marca, redes sociais, site ou estampas personalizadas.",
+        "description": "Integramos identidade visual, social media, web design e artes para camisas em sublimação com padrão consistente.",
         "features": [
-          "Identidade visual completa + logotipo",
-          "Landing page com botão de WhatsApp",
-          "10 artes personalizadas para redes sociais",
-          "Arquivos editáveis e prontos para uso digital e impresso"
+          "Identidade visual e artes para redes sociais",
+          "Landing page com botão direto para WhatsApp",
+          "Estampas exclusivas e fechamento para sublimação",
+          "Escopo montado conforme a demanda do projeto"
         ]
+      }
+    ],
+    "whatsapp": "Olá! Gostaria de conversar sobre o serviço de {{service}} com a Agency VisionLabs."
+  },
+  "manifesto": {
+    "first": "Não criamos apenas design.",
+    "second": "Criamos identidade.",
+    "footer": "Além do design / Desde agora"
+  },
+  "portfolio": {
+    "index": "04 / Arquivo",
+    "title": "Explore nosso",
+    "titleAccent": "universo criativo.",
+    "note": "Uma seleção organizada pelas pastas do acervo autorizado. Clique em qualquer peça para ampliar a arte e explorar o arquivo visual.",
+    "filter": "Filtrar projetos",
+    "all": "Todos",
+    "category": {
+      "CAMISAS": "CAMISAS",
+      "LINE UPs": "LINE UPS",
+      "LOGOTIPO": "LOGOTIPOS",
+      "MOSAICO": "MOSAICOS",
+      "SOCIAL MEDIA": "SOCIAL MEDIA",
+      "ILUSTRAÇÃO": "ILUSTRAÇÃO"
+    },
+    "zoom": "Ampliar {{category}} {{number}}",
+    "alt": "Arte de portfólio — {{category}} {{number}}",
+    "lightbox": "Visualização ampliada — {{category}} {{number}}",
+    "close": "Fechar visualização",
+    "expandedAlt": "Arte ampliada — {{category}} {{number}}"
+  },
+  "about": {
+    "index": "05 / Sobre",
+    "title": "Criatividade é a nossa visão.",
+    "titleAccent": "Design é a nossa linguagem.",
+    "lead": "A Agency VisionLabs é uma agência de design dedicada a transformar ideias em soluções visuais que comunicam, conectam e valorizam marcas.",
+    "body": "Acreditamos que um bom design vai além da estética. Ele transmite personalidade, fortalece a percepção de valor e cria conexões entre empresas e pessoas.",
+    "link": "Conheça o estúdio pelo WhatsApp",
+    "processIndex": "06 / Processo",
+    "processTitle": "Da primeira ideia",
+    "processTitleAccent": "ao resultado final.",
+    "steps": [
+      {
+        "title": "Conexão",
+        "text": "Entendemos o projeto, as necessidades e os objetivos da marca."
+      },
+      {
+        "title": "Direção criativa",
+        "text": "Definimos conceitos, referências e caminhos visuais."
+      },
+      {
+        "title": "Desenvolvimento",
+        "text": "Transformamos a estratégia em uma solução visual personalizada."
+      },
+      {
+        "title": "Refinamento e entrega",
+        "text": "Ajustamos os detalhes e preparamos os materiais finais conforme o escopo."
       }
     ]
   },
   "manifesto": {"first":"Não criamos apenas design.","second":"Criamos identidade.","footer":"Além do design / Desde agora"},
   "portfolio": {"index":"04 / Arquivo","title":"Explore nosso","titleAccent":"universo criativo.","note":"Uma seleção organizada pelas pastas do acervo autorizado. Clique em qualquer peça para ampliar a arte e usar as setas para navegar.","filter":"Filtrar projetos","all":"Todos","prev":"Peça anterior","next":"Próxima peça","category":{"CAMISAS":"CAMISAS","LINE UPs":"LINE UPS","LOGOTIPO":"LOGOTIPOS","MOSAICO":"MOSAICOS","SOCIAL MEDIA":"SOCIAL MEDIA","ILUSTRAÇÃO":"ILUSTRAÇÃO"},"zoom":"Ampliar {{category}} {{number}}","alt":"Arte de portfólio — {{category}} {{number}}","lightbox":"Visualização ampliada — {{category}} {{number}}","close":"Fechar visualização","expandedAlt":"Arte ampliada — {{category}} {{number}}"},
-  "about": {"index":"05 / Quem faz","title":"Altamiro à frente da","titleAccent":"Agency VisionLabs.","lead":"A Agency VisionLabs é o estúdio de design liderado por Altamiro, dedicado a transformar ideias em identidades visuais, artes para redes sociais, camisas em sublimação e sites que geram confiança e vendas.","body":"[PREENCHER: cidade e região de atendimento] • [PREENCHER: anos de experiência à frente da Agency VisionLabs e breve trajetória profissional]. Cada projeto é conduzido diretamente do primeiro contato à entrega final, sem intermediários.","founderLabel":"Fundador & Diretor Criativo","founderName":"Altamiro — Agency VisionLabs","founderPhotoPlaceholder":"[PREENCHER: foto do Altamiro]","founderMeta":"Atendimento: [PREENCHER: cidade/região e atendimento online]","link":"Conversar com o Altamiro no WhatsApp","processIndex":"06 / Processo","processTitle":"Da primeira ideia","processTitleAccent":"ao resultado final.","steps":[{"title":"Conexão","text":"Entendemos o projeto, as necessidades e os objetivos da marca."},{"title":"Direção criativa","text":"Definimos conceitos, referências e caminhos visuais."},{"title":"Desenvolvimento","text":"Transformamos a estratégia em uma solução visual personalizada."},{"title":"Refinamento e entrega","text":"Ajustamos os detalhes e preparamos os materiais finais conforme o escopo."}]},
+  "about": {"index":"05 / Sobre a VisionLabs","title":"Design com direção,","titleAccent":"processo e identidade própria.","lead":"A Agency VisionLabs é um estúdio de design dedicado a transformar ideias em identidades visuais, artes para redes sociais, camisas em sublimação e sites que comunicam valor e geram confiança.","body":"Acreditamos que um bom design vai além da estética. Trabalhamos com processo claro, escopo alinhado antes de começar e foco em soluções visuais sob medida para cada negócio.","link":"Falar com a VisionLabs no WhatsApp","processIndex":"06 / Processo","processTitle":"Da primeira ideia","processTitleAccent":"ao resultado final.","steps":[{"title":"Conexão","text":"Entendemos o projeto, as necessidades e os objetivos da marca."},{"title":"Direção criativa","text":"Definimos conceitos, referências e caminhos visuais."},{"title":"Desenvolvimento","text":"Transformamos a estratégia em uma solução visual personalizada."},{"title":"Refinamento e entrega","text":"Ajustamos os detalhes e preparamos os materiais finais conforme o escopo."}]},
   "values": {"index":"07 / Ponto de vista","title":"Mais do que aparência.","titleAccent":"Uma visão criativa.","items":["Criatividade com propósito.","Identidade visual consistente.","Atenção aos detalhes.","Design personalizado.","Comunicação visual estratégica."]},
-  "contact": {"index":"08 / Comece um projeto","title":"Sua próxima grande","titleAccent":"ideia começa aqui.","intro":"Conte um pouco sobre o que você está construindo. A próxima mensagem pode ser o começo de algo visualmente extraordinário.","name":"Seu nome","namePlaceholder":"Como podemos chamar você?","company":"Empresa","optional":"opcional","companyPlaceholder":"Nome da sua marca","service":"Qual serviço você procura?","undecided":"Ainda não sei. Preciso de orientação.","description":"Conte um pouco sobre seu projeto","descriptionPlaceholder":"O que você gostaria de criar?","deadline":"Prazo","deadlinePlaceholder":"Ex.: próximo mês","budget":"Investimento","budgetPlaceholder":"Faixa estimada","opened":"WhatsApp aberto","submit":"Enviar briefing","note":"Ao continuar, suas informações serão organizadas em uma mensagem e você será direcionado ao WhatsApp oficial.","whatsapp":"WhatsApp","instagram":"Instagram","faqIndex":"FAQ / antes de começar","faqTitle":"Tire suas dúvidas.","faqs":[{"question":"Quanto custa um projeto?","answer":"Temos pacotes iniciais a partir de R$ 497 (Start: logo e identidade básica), R$ 997 (Site que Vende: landing page com WhatsApp) e R$ 1.497 (Completo: identidade visual, site e 10 artes para redes sociais). Projetos sob medida têm orçamento fechado pelo WhatsApp."},{"question":"Qual é o prazo típico de entrega?","answer":"O prazo varia conforme o pacote e a complexidade do projeto: [PREENCHER: prazos típicos por tipo de projeto]. A data exata é combinada antes do início."},{"question":"Como funciona o pagamento?","answer":"[PREENCHER: regras de entrada e formas de pagamento aceitas]. Tudo é alinhado de forma transparente antes de começar."},{"question":"Quantas alterações estão incluídas?","answer":"[PREENCHER: número de rodadas de alterações incluídas em cada pacote]. Ajustes extras, se necessários, são combinados previamente."},{"question":"Quais arquivos finais eu recebo?","answer":"Para logotipos e identidade visual, você recebe arquivos em alta resolução e vetoriais (PNG, SVG e PDF). Para social media e sublimação, arquivos prontos para publicação ou gráfica. Para sites, a página publicada e configurada."},{"question":"Como faço para solicitar um orçamento?","answer":"Clique em qualquer botão de WhatsApp da página ou preencha o formulário de briefing ao lado para enviar sua necessidade diretamente para o nosso atendimento."}]},
-  "footer": {"title":"Grandes ideias merecem","titleAccent":"grandes visuais.","cta":"Vamos criar juntos","privacy":"Política de Privacidade","terms":"Termos de Uso","email":"[PREENCHER: e-mail comercial]"},
+  "contact": {"index":"08 / Comece um projeto","title":"Sua próxima grande","titleAccent":"ideia começa aqui.","intro":"Conte um pouco sobre o que você está construindo. A próxima mensagem pode ser o começo de algo visualmente extraordinário.","name":"Seu nome","namePlaceholder":"Como podemos chamar você?","company":"Empresa","optional":"opcional","companyPlaceholder":"Nome da sua marca","service":"Qual serviço você procura?","undecided":"Ainda não sei. Preciso de orientação.","description":"Conte um pouco sobre seu projeto","descriptionPlaceholder":"O que você gostaria de criar?","deadline":"Prazo","deadlinePlaceholder":"Ex.: próximo mês","budget":"Investimento","budgetPlaceholder":"Faixa estimada","opened":"WhatsApp aberto","submit":"Enviar briefing","note":"Ao continuar, suas informações serão organizadas em uma mensagem e você será direcionado ao WhatsApp oficial.","whatsapp":"WhatsApp","instagram":"Instagram","faqIndex":"FAQ / antes de começar","faqTitle":"Tire suas dúvidas.","faqs":[{"question":"Como funciona o orçamento?","answer":"Cada projeto tem um escopo único. Você nos conta o que precisa pelo WhatsApp ou pelo formulário de briefing ao lado; a VisionLabs avalia a complexidade, as entregas e o prazo e envia a proposta fechada antes de começar."},{"question":"Qual é o prazo de entrega?","answer":"O prazo varia conforme o tipo de serviço e o volume de entregas. A previsão exata é alinhada na proposta antes do início do projeto."},{"question":"Como funcionam pagamento e alterações?","answer":"As condições de pagamento e o número de rodadas de alterações são definidos no orçamento de acordo com o escopo combinado, sem surpresas."},{"question":"Quais serviços a Agency VisionLabs oferece?","answer":"Trabalhamos com identidade visual e logotipo, design para social media, web design e landing pages, camisas personalizadas e sublimação, line-ups para eventos e materiais gráficos."},{"question":"Quais arquivos finais eu recebo?","answer":"Para logotipos e identidade visual, você recebe arquivos em alta resolução e vetoriais (PNG, SVG e PDF). Para social media e sublimação, arquivos prontos para publicação ou gráfica. Para sites, a página publicada e configurada."},{"question":"Como faço para solicitar um orçamento?","answer":"Clique em qualquer botão de WhatsApp da página ou preencha o formulário de briefing ao lado para enviar os detalhes do seu projeto diretamente para a VisionLabs."}]},
+  "footer": {"title":"Grandes ideias merecem","titleAccent":"grandes visuais.","cta":"Vamos criar juntos","privacy":"Política de Privacidade","terms":"Termos de Uso"},
   "whatsapp": {"default":"Olá! Conheci a Agency VisionLabs através do site e gostaria de solicitar um orçamento para um projeto.","floatingLabel":"Pedir orçamento no WhatsApp","form":"Olá, Agency VisionLabs! Gostaria de solicitar um orçamento.\n\nNome: {{name}}\nEmpresa: {{company}}\nServiço: {{service}}\nDescrição do projeto: {{description}}\nPrazo: {{deadline}}\nInvestimento estimado: {{budget}}","notInformed":"Não informado"}
 }

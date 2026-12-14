@@ -6,12 +6,6 @@ import { useI18n } from "@/contexts/I18nContext";
 
 const WHATSAPP = "https://wa.me/5511968502169";
 
-// Seção de prova social: manter false até o Altamiro fornecer depoimentos, logos e números reais
-const SHOW_SOCIAL_PROOF = false;
-const REAL_TESTIMONIALS: Array<{ quote: string; author: string; company: string }> = [
-  // { quote: "[PREENCHER: depoimento real]", author: "[PREENCHER: nome]", company: "[PREENCHER: empresa]" },
-];
-
 function whatsappUrl(message: string) {
   return `${WHATSAPP}?text=${encodeURIComponent(message)}`;
 }
@@ -120,12 +114,11 @@ export default function Home() {
     };
   }, [menuOpen]);
 
-  const packages = useMemo(
+  const solutions = useMemo(
     () =>
       Array.from({ length: 3 }, (_, index) => ({
         name: t(`packages.items.${index}.name`),
-        price: t(`packages.items.${index}.price`),
-        deadline: t(`packages.items.${index}.deadline`),
+        audience: t(`packages.items.${index}.audience`),
         description: t(`packages.items.${index}.description`),
         features: Array.from({ length: 4 }, (__, fIndex) =>
           t(`packages.items.${index}.features.${fIndex}`),
@@ -134,7 +127,7 @@ export default function Home() {
       })),
     [t],
   );
-  const navItems = [["nav.home", "inicio"], ["nav.services", "servicos"], ["nav.packages", "pacotes"], ["nav.portfolio", "portfolio"], ["nav.about", "sobre"], ["nav.contact", "contato"]] as const;
+  const navItems = [["nav.home", "inicio"], ["nav.services", "servicos"], ["nav.packages", "solucoes"], ["nav.portfolio", "portfolio"], ["nav.about", "sobre"], ["nav.contact", "contato"]] as const;
 
   return (
     <main className="site-shell">
@@ -165,7 +158,7 @@ export default function Home() {
 
       <section id="servicos" className="services-section section-pad"><div className="section-heading split-heading"><div><p className="section-index">{t("services.index")}</p><h2>{t("services.title")}<br /><span>{t("services.titleAccent")}</span></h2></div><p className="heading-note">{t("services.note")}</p></div><div className="services-list">{services.map((service) => <a className="service-row" href={whatsappUrl(t("services.whatsapp", { service: service.title }))} target="_blank" rel="noreferrer" key={service.id}><span className="service-id">{service.id}</span><h3>{service.title}</h3><p>{service.text}</p><span className="service-cta-hint">{t("services.cardCta")} <ArrowUpRight className="service-arrow" size={16} /></span></a>)}</div><div className="service-internal-links" style={{ marginTop: "28px" }}><Link href="/identidade-visual" className="text-link">Identidade Visual <ArrowUpRight size={15} /></Link><Link href="/social-media" className="text-link">Social Media <ArrowUpRight size={15} /></Link><Link href="/web-design" className="text-link">Web Design <ArrowUpRight size={15} /></Link><Link href="/camisas-sublimacao" className="text-link">Camisas e Sublimação <ArrowUpRight size={15} /></Link></div></section>
 
-      <section id="pacotes" className="packages-section section-pad">
+      <section id="solucoes" className="packages-section section-pad">
         <div className="section-heading split-heading">
           <div>
             <p className="section-index">{t("packages.index")}</p>
@@ -174,22 +167,21 @@ export default function Home() {
           <p className="heading-note">{t("packages.note")}</p>
         </div>
         <div className="packages-grid">
-          {packages.map((pkg) => (
-            <article className={`package-card ${pkg.featured ? "package-card-featured" : ""}`} key={pkg.name}>
+          {solutions.map((item) => (
+            <article className={`package-card ${item.featured ? "package-card-featured" : ""}`} key={item.name}>
               <div className="package-head">
-                <h3>{pkg.name}</h3>
-                <p className="package-price"><span>{t("packages.from")}</span> <strong>{pkg.price}</strong></p>
+                <h3>{item.name}</h3>
+                <p className="package-audience">{item.audience}</p>
               </div>
-              <p className="package-desc">{pkg.description}</p>
-              <p className="package-deadline">{pkg.deadline}</p>
+              <p className="package-desc">{item.description}</p>
               <ul className="package-features">
-                {pkg.features.map((feat) => (
+                {item.features.map((feat) => (
                   <li key={feat}><Check size={15} aria-hidden="true" /> <span>{feat}</span></li>
                 ))}
               </ul>
               <a
-                className={`button ${pkg.featured ? "button-primary" : "text-link"} package-cta`}
-                href={whatsappUrl(t("packages.whatsapp", { package: pkg.name, price: pkg.price }))}
+                className={`button ${item.featured ? "button-primary" : "text-link"} package-cta`}
+                href={whatsappUrl(t("packages.whatsapp", { service: item.name }))}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -235,20 +227,7 @@ export default function Home() {
         );
       })() : null}
 
-      {SHOW_SOCIAL_PROOF && REAL_TESTIMONIALS.length > 0 ? (
-        <section id="depoimentos" className="social-proof-section section-pad">
-          <div className="social-proof-grid">
-            {REAL_TESTIMONIALS.map((item) => (
-              <blockquote className="social-proof-card" key={`${item.author}-${item.company}`}>
-                <p>“{item.quote}”</p>
-                <footer><strong>{item.author}</strong> — <span>{item.company}</span></footer>
-              </blockquote>
-            ))}
-          </div>
-        </section>
-      ) : null}
-
-      <section id="sobre" className="about-section section-pad"><div className="about-layout"><div><p className="section-index">{t("about.index")}</p><h2>{t("about.title")}<br /><span>{t("about.titleAccent")}</span></h2><div className="about-founder"><div className="about-founder-photo" aria-label={t("about.founderPhotoPlaceholder")}><span>{t("about.founderPhotoPlaceholder")}</span></div><div className="about-founder-info"><span className="about-founder-role">{t("about.founderLabel")}</span><strong>{t("about.founderName")}</strong><p>{t("about.founderMeta")}</p></div></div></div><div className="about-copy"><p className="large-copy">{t("about.lead")}</p><p>{t("about.body")}</p><a className="text-link" href={whatsappUrl(defaultMessage)} target="_blank" rel="noreferrer">{t("about.link")} <ArrowUpRight size={15} /></a></div></div><div className="process-wrap"><div className="process-intro"><p className="section-index">{t("about.processIndex")}</p><h3>{t("about.processTitle")}<br />{t("about.processTitleAccent")}</h3></div><div className="process-list">{process.map((step) => <div className="process-step" key={step.id}><span>{step.id}</span><div><h4>{step.title}</h4><p>{step.text}</p></div></div>)}</div></div></section>
+      <section id="sobre" className="about-section section-pad"><div className="about-layout"><div><p className="section-index">{t("about.index")}</p><h2>{t("about.title")}<br /><span>{t("about.titleAccent")}</span></h2></div><div className="about-copy"><p className="large-copy">{t("about.lead")}</p><p>{t("about.body")}</p><a className="text-link" href={whatsappUrl(defaultMessage)} target="_blank" rel="noreferrer">{t("about.link")} <ArrowUpRight size={15} /></a></div></div><div className="process-wrap"><div className="process-intro"><p className="section-index">{t("about.processIndex")}</p><h3>{t("about.processTitle")}<br />{t("about.processTitleAccent")}</h3></div><div className="process-list">{process.map((step) => <div className="process-step" key={step.id}><span>{step.id}</span><div><h4>{step.title}</h4><p>{step.text}</p></div></div>)}</div></div></section>
 
       <section className="values-section section-pad"><p className="section-index">{t("values.index")}</p><div className="values-layout"><h2>{t("values.title")}<br /><span>{t("values.titleAccent")}</span></h2><div className="values-list">{Array.from({ length: 5 }, (_, index) => <p key={index}><span>{String(index + 1).padStart(2, "0")}</span> {t(`values.items.${index}`)}</p>)}</div></div></section>
 

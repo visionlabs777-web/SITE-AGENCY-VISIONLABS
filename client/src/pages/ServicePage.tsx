@@ -1,6 +1,5 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { ArrowLeft, ArrowUpRight, Check, ChevronDown, MessageCircle } from "lucide-react";
-import { useState } from "react";
 import { Link } from "wouter";
 import { portfolioProjects, type PortfolioCategory } from "@/lib/portfolio";
 
@@ -21,7 +20,7 @@ type ServiceConfig = {
   h1: string;
   h1Accent: string;
   intro: string;
-  priceLabel: string;
+  quoteLabel: string;
   deadlineLabel: string;
   whatsappMessage: string;
   included: string[];
@@ -35,15 +34,15 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     slug: "identidade-visual",
     metaTitle: "Criação de Logo e Identidade Visual | Agency VisionLabs",
     metaDescription:
-      "Criação de logotipo profissional e identidade visual completa para marcas que querem se destacar. Pacote Start a partir de R$ 497. Peça seu orçamento no WhatsApp.",
+      "Criação de logotipo profissional e identidade visual completa para marcas que querem se destacar. Solicite seu orçamento personalizado pelo WhatsApp.",
     serviceName: "Identidade Visual e Logotipo",
     eyebrow: "Serviço / Identidade Visual",
     h1: "Criação de logo e",
     h1Accent: "identidade visual completa.",
     intro:
-      "Desenvolvemos logotipos exclusivos e sistemas visuais prontos para dar credibilidade à sua empresa no Instagram, WhatsApp, embalagens e impressos.",
-    priceLabel: "A partir de R$ 497 (Pacote Start)",
-    deadlineLabel: "Prazo típico: [PREENCHER: prazo de entrega de logo e identidade visual]",
+      "Desenvolvemos logotipos exclusivos e sistemas visuais prontos para dar credibilidade à sua marca no Instagram, WhatsApp, embalagens e impressos.",
+    quoteLabel: "Orçamento personalizado conforme escopo do projeto",
+    deadlineLabel: "Prazo definido na proposta antes do início",
     whatsappMessage:
       "Olá! Vi a página de Identidade Visual e Logotipo da Agency VisionLabs e gostaria de solicitar um orçamento.",
     included: [
@@ -60,14 +59,14 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
           "Você recebe os arquivos vetoriais e em alta resolução (SVG, PDF e PNG com fundo transparente), prontos para redes sociais, sites e gráfica.",
       },
       {
-        question: "Quantas alterações estão incluídas?",
+        question: "Como funciona o orçamento e o prazo?",
         answer:
-          "[PREENCHER: número de rodadas de alterações incluídas no pacote de identidade visual].",
+          "Você conta o que precisa pelo WhatsApp ou formulário; avaliamos o escopo e retornamos com orçamento, número de alterações e prazo fechados antes de começar.",
       },
       {
         question: "Como funciona o pagamento?",
         answer:
-          "[PREENCHER: entrada e formas de pagamento aceitas]. Tudo é alinhado pelo WhatsApp antes do início.",
+          "As condições de entrada e formas de pagamento são alinhadas diretamente na proposta pelo WhatsApp antes do início.",
       },
     ],
   },
@@ -75,15 +74,15 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     slug: "social-media",
     metaTitle: "Design para Social Media e Instagram | Agency VisionLabs",
     metaDescription:
-      "Artes estratégicas para Instagram, feed organizado, carrosséis e campanhas que geram cliques no WhatsApp. Peça seu orçamento com a Agency VisionLabs.",
+      "Artes estratégicas para Instagram, feed organizado, carrosséis e campanhas que geram cliques no WhatsApp. Solicite um orçamento com a Agency VisionLabs.",
     serviceName: "Design para Social Media",
     eyebrow: "Serviço / Social Media",
     h1: "Design para redes sociais",
     h1Accent: "focado em atenção e vendas.",
     intro:
       "Criamos artes para feed, carrosséis, stories, mosaicos e divulgação de eventos com identidade consistente para transformar seguidores em clientes.",
-    priceLabel: "Consulte valores ou Pacote Completo a partir de R$ 1.497",
-    deadlineLabel: "Prazo típico: [PREENCHER: prazo para pacotes de artes de social media]",
+    quoteLabel: "Orçamento personalizado conforme volume e frequência",
+    deadlineLabel: "Prazo definido na proposta antes do início",
     whatsappMessage:
       "Olá! Vi a página de Design para Social Media da Agency VisionLabs e gostaria de solicitar um orçamento.",
     included: [
@@ -95,14 +94,14 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     portfolioCategories: ["SOCIAL MEDIA", "MOSAICO", "LINE UPs"],
     faqs: [
       {
-        question: "Posso contratar um pacote mensal ou avulso?",
+        question: "Posso contratar demandas pontuais ou recorrentes?",
         answer:
-          "Sim. Podemos fechar pacotes avulsos (como as 10 artes do Pacote Completo) ou demandas específicas alinhadas pelo WhatsApp.",
+          "Sim. Montamos o orçamento de acordo com a quantidade de peças e a necessidade da sua marca, alinhando tudo pelo WhatsApp.",
       },
       {
         question: "As artes já vêm no tamanho certo do Instagram?",
         answer:
-          "Sim, todas as peças são entregues nos formatos corretos para feed, carrossel e stories.",
+          "Sim, todas as peças são entregues nos formatos adequados para feed, carrossel e stories.",
       },
       {
         question: "Vocês também criam artes para eventos e line-ups?",
@@ -115,15 +114,15 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     slug: "web-design",
     metaTitle: "Criação de Sites e Landing Pages | Agency VisionLabs",
     metaDescription:
-      "Sites e landing pages rápidas, responsivas no celular e com botão direto para WhatsApp. Pacote Site que Vende a partir de R$ 997.",
+      "Sites e landing pages rápidas, responsivas no celular e com botão direto para WhatsApp. Solicite um orçamento personalizado na Agency VisionLabs.",
     serviceName: "Web Design e Landing Pages",
     eyebrow: "Serviço / Web Design",
     h1: "Sites e landing pages",
     h1Accent: "feitas para converter no WhatsApp.",
     intro:
       "Projetamos páginas modernas, leves no celular e estruturadas para aparecer no Google e transformar visitantes em conversas no WhatsApp.",
-    priceLabel: "A partir de R$ 997 (Pacote Site que Vende)",
-    deadlineLabel: "Prazo típico: [PREENCHER: prazo de entrega de landing page/site]",
+    quoteLabel: "Orçamento personalizado conforme páginas e funcionalidades",
+    deadlineLabel: "Prazo definido na proposta antes do início",
     whatsappMessage:
       "Olá! Vi a página de Web Design e Landing Pages da Agency VisionLabs e gostaria de solicitar um orçamento.",
     included: [
@@ -134,7 +133,7 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     ],
     portfolioCategories: [],
     portfolioEmptyNote:
-      "[PREENCHER: links e capturas de tela de sites/landing pages publicados pela Agency VisionLabs]",
+      "Projetos de web design e landing pages são apresentados sob consulta diretamente pelo WhatsApp.",
     faqs: [
       {
         question: "O site funciona bem no celular?",
@@ -142,14 +141,14 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
           "Sim. Como a maior parte dos acessos vem do Instagram e WhatsApp, todo o layout é pensado primeiro para telas de celular.",
       },
       {
-        question: "Domínio e hospedagem estão incluídos?",
+        question: "O que define o valor e o prazo do site?",
         answer:
-          "[PREENCHER: informar se domínio/hospedagem são contratados à parte pelo cliente com orientação do estúdio].",
+          "Avaliamos o objetivo da página, quantidade de seções, integrações e conteúdo necessário para enviar um orçamento e prazo fechados antes de iniciar.",
       },
       {
-        question: "Qual é o prazo para colocar o site no ar?",
+        question: "Vocês orientam sobre domínio e publicação?",
         answer:
-          "[PREENCHER: prazo típico para publicação de landing page após envio dos textos e fotos].",
+          "Sim, alinhamos os detalhes de domínio e publicação junto com a proposta do projeto.",
       },
     ],
   },
@@ -164,8 +163,8 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     h1Accent: "e sublimação profissional.",
     intro:
       "Desenvolvemos estampas exclusivas para camisas personalizadas, uniformes empresariais, equipes e eventos, entregues no padrão técnico certo para sublimação.",
-    priceLabel: "Orçamento sob medida: [PREENCHER: valor inicial para arte de camisa/sublimação]",
-    deadlineLabel: "Prazo típico: [PREENCHER: prazo de criação de arte para sublimação]",
+    quoteLabel: "Orçamento personalizado conforme complexidade da estampa",
+    deadlineLabel: "Prazo definido na proposta antes do início",
     whatsappMessage:
       "Olá! Vi a página de Camisas e Sublimação da Agency VisionLabs e gostaria de solicitar um orçamento.",
     included: [
@@ -177,9 +176,9 @@ export const SERVICE_PAGES: Record<ServiceSlug, ServiceConfig> = {
     portfolioCategories: ["CAMISAS"],
     faqs: [
       {
-        question: "Vocês fazem apenas a arte ou também a produção física?",
+        question: "Como funciona o atendimento para camisas e sublimação?",
         answer:
-          "[PREENCHER: esclarecer se a Agency VisionLabs entrega apenas a arte/fechamento para sublimação ou se também atende produção física na cidade].",
+          "Você nos envia sua ideia, referências e necessidades pelo WhatsApp. Avaliamos o escopo e passamos o orçamento e prazo fechados antes de começar.",
       },
       {
         question: "Em qual formato o arquivo vai para a estamparia?",
@@ -308,8 +307,8 @@ export default function ServicePage({ slug }: { slug: ServiceSlug }) {
 
         <div className="service-page-meta">
           <div>
-            <span>Investimento</span>
-            <strong>{config.priceLabel}</strong>
+            <span>Orçamento</span>
+            <strong>{config.quoteLabel}</strong>
           </div>
           <div>
             <span>Prazo</span>
@@ -319,10 +318,10 @@ export default function ServicePage({ slug }: { slug: ServiceSlug }) {
 
         <div className="hero-actions" style={{ marginTop: "28px" }}>
           <a className="button button-primary" href={whatsappHref} target="_blank" rel="noreferrer">
-            Pedir orçamento no WhatsApp <ArrowUpRight size={17} />
+            Solicitar orçamento no WhatsApp <ArrowUpRight size={17} />
           </a>
-          <Link className="text-link" href="/#pacotes">
-            Ver todos os pacotes
+          <Link className="text-link" href="/#solucoes">
+            Ver soluções
           </Link>
         </div>
       </section>
@@ -361,7 +360,7 @@ export default function ServicePage({ slug }: { slug: ServiceSlug }) {
             ))}
           </div>
         ) : (
-          <p style={{ color: "var(--muted)", fontFamily: "var(--mono)", fontSize: "13px" }}>
+          <p style={{ color: "var(--muted)", fontFamily: "var(--body)", fontSize: "15px" }}>
             {config.portfolioEmptyNote}
           </p>
         )}
@@ -407,7 +406,7 @@ export default function ServicePage({ slug }: { slug: ServiceSlug }) {
         href={whatsappHref}
         target="_blank"
         rel="noreferrer"
-        aria-label={`Pedir orçamento de ${config.serviceName} no WhatsApp`}
+        aria-label={`Solicitar orçamento de ${config.serviceName} no WhatsApp`}
       >
         <MessageCircle size={20} aria-hidden="true" />
         <span>WhatsApp</span>
