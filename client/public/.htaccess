@@ -15,7 +15,7 @@
   RewriteRule ^ - [L]
 
   # Rotas conhecidas da SPA retornam index.html (200)
-  RewriteRule ^(identidade-visual|social-media|web-design|camisas-sublimacao|privacidade|termos)/?$ /index.html [L]
+  RewriteRule ^(catalogo|identidade-visual|social-media|web-design|camisas-sublimacao|privacidade|termos)/?$ /index.html [L]
 
   # Qualquer outra rota retorna 404 real
   RewriteRule ^ - [R=404,L]

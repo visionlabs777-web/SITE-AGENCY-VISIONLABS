@@ -23,6 +23,10 @@
       "destination": "/index.html"
     },
     {
+      "source": "/catalogo",
+      "destination": "/index.html"
+    },
+    {
       "source": "/identidade-visual",
       "destination": "/index.html"
     },
