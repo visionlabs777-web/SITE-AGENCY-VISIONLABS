@@ -4,9 +4,46 @@
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/public",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.agencyvisionlabs.com"
+        }
+      ],
+      "destination": "https://agencyvisionlabs.com/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!assets/|api/).*)",
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/identidade-visual",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/social-media",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/web-design",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/camisas-sublimacao",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacidade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/termos",
       "destination": "/index.html"
     }
   ]

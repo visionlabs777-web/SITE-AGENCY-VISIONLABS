@@ -1,0 +1,22 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Redireciona www para o domínio principal sem www (301)
+  RewriteCond %{HTTP_HOST} ^www\.agencyvisionlabs\.com$ [NC]
+  RewriteRule ^(.*)$ https://agencyvisionlabs.com/$1 [L,R=301]
+
+  # Força HTTPS
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+  # Serve arquivos estáticos reais diretamente (robots.txt, sitemap.xml, assets, etc.)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Rotas conhecidas da SPA retornam index.html (200)
+  RewriteRule ^(identidade-visual|social-media|web-design|camisas-sublimacao|privacidade|termos)/?$ /index.html [L]
+
+  # Qualquer outra rota retorna 404 real
+  RewriteRule ^ - [R=404,L]
+</IfModule>
