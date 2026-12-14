@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { ArrowLeft, ArrowUpRight, Check, ChevronDown, MessageCircle } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, ChevronDown } from "lucide-react";
 import { Link } from "wouter";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { portfolioProjects, type PortfolioCategory } from "@/lib/portfolio";
 
 const WHATSAPP = "https://wa.me/5511968502169";
@@ -408,7 +409,7 @@ export default function ServicePage({ slug }: { slug: ServiceSlug }) {
         rel="noreferrer"
         aria-label={`Solicitar orçamento de ${config.serviceName} no WhatsApp`}
       >
-        <MessageCircle size={20} aria-hidden="true" />
+        <WhatsAppIcon size={20} />
         <span>WhatsApp</span>
       </a>
     </main>
